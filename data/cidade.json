@@ -1,0 +1,122 @@
+[
+  {
+    "UF": "RN",
+    "NM_CIDADE": "NATAL",
+    "CD_IBGE": 2408102
+  },
+  {
+    "UF": "RN",
+    "NM_CIDADE": "PARNAMIRIM",
+    "CD_IBGE": 2403251
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "GOIANA",
+    "CD_IBGE": 2606200
+  },
+  {
+    "UF": "AL",
+    "NM_CIDADE": "MARECHAL DEODORO",
+    "CD_IBGE": 2704708
+  },
+  {
+    "UF": "AL",
+    "NM_CIDADE": "MACEIO",
+    "CD_IBGE": 2704302
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "JABOATAO DOS GUARARAPES",
+    "CD_IBGE": 2607901
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "PAULISTA",
+    "CD_IBGE": 2610707
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "OLINDA",
+    "CD_IBGE": 2609600
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "RECIFE",
+    "CD_IBGE": 2611606
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "CABO DE SANTO AGOSTINHO",
+    "CD_IBGE": 2602902
+  },
+  {
+    "UF": "CE",
+    "NM_CIDADE": "SOBRAL",
+    "CD_IBGE": 2312908
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "CARUARU",
+    "CD_IBGE": 2604106
+  },
+  {
+    "UF": "RN",
+    "NM_CIDADE": "MOSSORO",
+    "CD_IBGE": 2408003
+  },
+  {
+    "UF": "AL",
+    "NM_CIDADE": "ARAPIRACA",
+    "CD_IBGE": 2700300
+  },
+  {
+    "UF": "CE",
+    "NM_CIDADE": "FORTALEZA",
+    "CD_IBGE": 2304400
+  },
+  {
+    "UF": "CE",
+    "NM_CIDADE": "AQUIRAZ",
+    "CD_IBGE": 2301000
+  },
+  {
+    "UF": "CE",
+    "NM_CIDADE": "EUSEBIO",
+    "CD_IBGE": 2304285
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "PETROLINA",
+    "CD_IBGE": 2611101
+  },
+  {
+    "UF": "PB",
+    "NM_CIDADE": "JOAO PESSOA",
+    "CD_IBGE": 2507507
+  },
+  {
+    "UF": "PB",
+    "NM_CIDADE": "CABEDELO",
+    "CD_IBGE": 2503209
+  },
+  {
+    "UF": "PB",
+    "NM_CIDADE": "CAMPINA GRANDE",
+    "CD_IBGE": 2504009
+  },
+  {
+    "UF": "CE",
+    "NM_CIDADE": "JUAZEIRO DO NORTE",
+    "CD_IBGE": 2307304
+  },
+  {
+    "UF": "PI",
+    "NM_CIDADE": "PARNAIBA",
+    "CD_IBGE": 2207702
+  },
+  {
+    "UF": "PI",
+    "NM_CIDADE": "TERESINA",
+    "CD_IBGE": 2211001
+  }
+]
