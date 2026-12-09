@@ -1,3 +1,11 @@
+## [1.3.0] - 2026-12-09
+- Arrastar cabeçalhos da tabela para reorganizar colunas horizontalmente.
+- Persistência automática da ordem e seleção de colunas em localStorage.
+- Clique ou Enter em uma linha abre detalhes verticais somente das colunas visíveis.
+- Paginação de 500 registros adicionada.
+- Correção dos aliases reais CD_IBGE, CD_HP e NM_CIDADE mantida.
+- Bases originais preservadas sem alteração.
+
 # Changelog
 
 ## [1.1.0] - 2026-12-09
@@ -17,14 +25,3 @@
 - Índices Map, relacionamentos HP/CIDADE/VENDA e busca integrada.
 - Cores por situação, tabela paginada, ordenação e seleção de colunas.
 - Manifesto para caminhos JSON/JSON.GZ e testes de regras.
-
-## [1.2.0] - 2026-12-09
-### Corrigido
-- Mapeamento real CIDADE.CD_IBGE para HP.COD_IBGE.
-- Mapeamento real VENDA.CD_HP para HP.COD_HP.
-- Identificacao de cidade por CIDADE.NM_CIDADE.
-- Preservados todos os arquivos JSON/JSON.GZ originais do pacote recebido.
-### Validacao
-- Inspecionados 24 registros CIDADE, 217.635 HP e 33.196 VENDA.
-- Confirmados 217.635 HP com cidade e 33.117 registros VENDA associados a HP; 79 vendas sem HP correspondente.
-- NUM_CONTRATO pesquisado em HP; NR_CONTRATO da VENDA nao e tratado como numero do contrato.

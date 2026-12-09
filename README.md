@@ -45,7 +45,7 @@ Dashboard estático para consultar HPs, imóveis, contratos, topologia e disponi
 ## Segurança
 **GitHub Pages é público.** Dados pessoais, contratos e informações comerciais restritas não devem ser publicados em arquivos JSON públicos. Omitir dados da tela não os protege. Para bases restritas, use autenticação e autorização em backend.
 
-## Correcoes 1.2.0 com as bases reais
-A base CIDADE utiliza `CD_IBGE`, `NM_CIDADE`, `UF`; HP utiliza `COD_IBGE`, `COD_HP`, `NUM_CONTRATO`; VENDA utiliza `CD_HP`, `NR_CONTRATO`, `IND_DT`. Os aliases em `js/data.js` reconhecem esses nomes sem alterar as bases. `NR_CONTRATO` em VENDA nao equivale a `NUM_CONTRATO` em HP.
+## Versão 1.3.0
+Na tabela de resultados, arraste o cabeçalho de uma coluna e solte sobre outro para mudar a ordem. A seleção e a ordem ficam memorizadas no navegador (localStorage). Clique em uma linha para abrir a leitura vertical das colunas exibidas; feche com ESC ou FECHAR. A paginação inclui 500 linhas.
 
-**Para publicar:** extraia este pacote e copie o conteudo de `hp_release_1_2_0/` para a raiz do repositorio `hp`, preservando o backup anterior. Os tres arquivos de dados originais estao incluidos neste pacote.
+A versão contém os arquivos JSON originais do pacote fornecido; não publique dados restritos em repositórios públicos.
