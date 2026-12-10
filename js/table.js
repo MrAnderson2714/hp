@@ -1,4 +1,4 @@
-import {norm,value} from './data.js';
+import {norm,value} from './data.js?v=1.5.5';
 const preferred=['UF','CIDADE','COD_IBGE','COD_HP','COD_IMOVEL','NUM_CONTRATO','COD_NODE','TOPOLOGIA_GPON','ENDERECO_COMPLETO','IND_DT','DSC_MOTIVO_SITUACAO','DSC_SITUACAO_COMERCIAL_VIRTUA'];
 export function defaults(columns){return preferred.map(name=>columns.find(c=>norm(c.name)===name&&(['UF','CIDADE','COD_IBGE'].includes(name)?c.role==='cidade':name==='NUM_CONTRATO'?c.role==='venda':c.role==='hp'))||columns.find(c=>norm(c.name)===name)).filter(Boolean).map(c=>c.id);}
 export function restore(columns){let ids;try{ids=JSON.parse(localStorage.getItem('hp-columns-v1'));}catch{}const available=new Set(columns.map(c=>c.id));return Array.isArray(ids)?ids.filter(id=>available.has(id)):defaults(columns);}

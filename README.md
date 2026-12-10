@@ -1,3 +1,7 @@
+# Versão 1.5.5
+
+Correção de cache: `index.html` e imports dos módulos JavaScript usam versão explícita para evitar execução de código antigo após a publicação. A legenda amarela **Desabilitado** e a cor amarela das linhas são aplicadas a `DSC_STATUS_CONTRATO = DESABILITADO` quando não houver bloqueio vermelho prioritário.
+
 # Versão 1.5.4
 
 A legenda **Desabilitado** (amarelo) identifica registros cujo `DSC_STATUS_CONTRATO` é `DESABILITADO`. É clicável para ocultar/exibir os registros e atualiza os totalizadores. A prioridade de bloqueios comerciais e técnicos em vermelho é mantida.

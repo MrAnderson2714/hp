@@ -1,7 +1,7 @@
-import {sumVisibleHP} from './totals.js';
-import {loadBases,buildModel,norm} from './data.js';
-import {search,categoryCounts,filterCategories,categories} from './search.js';
-import {defaults,restore,persist,sortRows,renderTable} from './table.js';
+import {sumVisibleHP} from './totals.js?v=1.5.5';
+import {loadBases,buildModel,norm} from './data.js?v=1.5.5';
+import {search,categoryCounts,filterCategories,categories} from './search.js?v=1.5.5';
+import {defaults,restore,persist,sortRows,renderTable} from './table.js?v=1.5.5';
 const $=id=>document.getElementById(id);const ui={uf:$('uf'),city:$('city'),section:$('search-section'),results:$('results'),query:$('query'),message:$('message'),status:$('status'),error:$('error'),head:$('thead'),body:$('tbody'),page:$('page-info'),prev:$('prev'),next:$('next')};
 let model,rows=[],visible=[],selected=[],page=1,size=25,sortId='',sortDir=1,draft=[],active=new Set(categories.map(x=>x[0]));
 function option(select,value,label){const o=document.createElement('option');o.value=value;o.textContent=label;select.add(o);}

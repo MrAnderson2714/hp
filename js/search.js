@@ -1,4 +1,4 @@
-import {field,norm,key} from './data.js';
+import {field,norm,key} from './data.js?v=1.5.5';
 const exact=['NUM_CONTRATO','COD_HP','COD_IMOVEL'];
 const partial=['COD_NODE','TOPOLOGIA_GPON','ENDERECO_COMPLETO','IND_DT'];
 // Remove punctuation for search comparisons only; original identifiers and joins are untouched.

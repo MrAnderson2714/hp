@@ -1,3 +1,8 @@
+## [1.5.5] - 2026-12-10
+- Corrigido problema de atualização em cache dos módulos JavaScript com identificador de versão nos imports.
+- Confirmada regra amarela para DSC_STATUS_CONTRATO = DESABILITADO, inclusive quando DSC_MOTIVO_SITUACAO = NAO INSTALADO.
+- Preservada prioridade vermelha de bloqueios técnicos e comerciais.
+
 ## [1.5.4] - 2026-12-10
 - Nova legenda amarela **Desabilitado** para DSC_STATUS_CONTRATO = DESABILITADO.
 - A legenda possui contador e filtro clicável; linhas correspondentes são amarelas.
