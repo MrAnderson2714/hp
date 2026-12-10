@@ -9,3 +9,6 @@ th[draggable=true]{cursor:grab}th[draggable=true]:active{cursor:grabbing}tbody t
 /* v1.5.2: largura consistente dos tres totalizadores */
 .totals .total-card{min-width:132px}
 @media(max-width:700px){.totals .total-card{min-width:110px}}
+
+/* v1.5.4: contrato desabilitado */
+.dot.yellow{background:#fef08a;border-color:#eab308}tr.row-yellow{background:#fef9c3}

@@ -1,3 +1,9 @@
+## [1.5.4] - 2026-12-10
+- Nova legenda amarela **Desabilitado** para DSC_STATUS_CONTRATO = DESABILITADO.
+- A legenda possui contador e filtro clicável; linhas correspondentes são amarelas.
+- Bloqueios comerciais e técnicos permanecem prioritários (vermelho).
+- Mantidos os totalizadores QTD_CABLE, QTD_EMTA e QTD_DECODER_HD.
+
 ## [1.5.3] - 2026-12-10
 - Substituídos os totalizadores por QTD_CABLE, QTD_EMTA e QTD_DECODER_HD, nessa ordem.
 - Identificação da versão 1.5.3 no cabeçalho.

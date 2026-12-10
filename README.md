@@ -1,3 +1,7 @@
+# Versão 1.5.4
+
+A legenda **Desabilitado** (amarelo) identifica registros cujo `DSC_STATUS_CONTRATO` é `DESABILITADO`. É clicável para ocultar/exibir os registros e atualiza os totalizadores. A prioridade de bloqueios comerciais e técnicos em vermelho é mantida.
+
 # Versão 1.5.3
 
 Totalizadores, da esquerda para a direita: **QTD_CABLE**, **QTD_EMTA**, **QTD_DECODER_HD**. As somas respeitam os filtros de pesquisa e legenda, consideram todas as páginas e contam cada HP uma vez, mesmo com múltiplas vendas. Versão identificada no cabeçalho.

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {classify,categories,categoryCounts,filterCategories} from '../js/search.js';
+test('contrato desabilitado fica amarelo',()=>{assert.equal(classify({DSC_STATUS_CONTRATO:'DESABILITADO',DSC_MOTIVO_SITUACAO:'INSTALADO'},null),'yellow');assert.equal(classify({DSC_STATUS_CONTRATO:'desabilitado'},null),'yellow');});
+test('bloqueio prevalece sobre desabilitado',()=>assert.equal(classify({DSC_STATUS_CONTRATO:'DESABILITADO',DSC_MOTIVO_SITUACAO:'BLOQUEADO PELA ENGENHARIA'},null),'red'));
+test('legenda filtra amarelos',()=>{assert.ok(categories.some(([id])=>id==='yellow'));const rows=[{color:'yellow'},{color:'green'}];assert.equal(categoryCounts(rows).yellow,1);assert.equal(filterCategories(rows,new Set(['yellow'])).length,1);});
