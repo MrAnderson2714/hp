@@ -1,0 +1,1 @@
+export function sumVisibleHP(rows,fieldName){const unique=new Set();let total=0;for(const row of rows){const h=row.hp;if(!h||unique.has(h))continue;unique.add(h);const raw=h[fieldName];if(raw===null||raw===undefined||raw==='')continue;const n=typeof raw==='number'?raw:Number(String(raw).trim().replace(',','.'));if(Number.isFinite(n))total+=n;}return total;}

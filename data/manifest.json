@@ -1,1 +1,7 @@
-{"bases":{"cidade":["./data/cidade.json"],"hp":["./data/hp.json.gz","./data/hp.json"],"venda":["./data/venda.json"]}}
+{
+  "bases": {
+    "cidade": ["./data/cidade.json", "./data/cidade.json.gz"],
+    "hp": ["./data/hp.json.gz", "./data/hp.json"],
+    "venda": ["./data/venda.json", "./data/venda.json.gz"]
+  }
+}

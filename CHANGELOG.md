@@ -1,6 +1,33 @@
+## [1.5.0] - 2026-12-10
+- Totalizadores de QTD_DECODER_HD, QTD_PONTO_HFC e QTD_PONTO_GPON na área de resultados.
+- Totais calculados somente nos registros após filtros de legenda, independentemente da página.
+- Evitada contagem dupla do mesmo objeto HP quando há várias vendas.
+- Legendas clicáveis com contadores; data de atualização no cabeçalho.
+
+## [1.3.0] - 2026-12-09
+- Arrastar cabeçalhos da tabela para reorganizar colunas horizontalmente.
+- Persistência automática da ordem e seleção de colunas em localStorage.
+- Clique ou Enter em uma linha abre detalhes verticais somente das colunas visíveis.
+- Paginação de 500 registros adicionada.
+- Correção dos aliases reais CD_IBGE, CD_HP e NM_CIDADE mantida.
+- Bases originais preservadas sem alteração.
+
 # Changelog
-## 1.4.0 - 2026-12-10
-- Adicionado indicador ATUALIZAÇÃO com data baseada em Last-Modified das bases ou updatedAt explícito do manifesto.
-- Adicionadas contagens por situação e filtros clicáveis nas legendas.
-- Filtros recalculam tabela, total exibido e paginação, preservando o conjunto original da pesquisa.
-- Mantidas funcionalidades da 1.3.0.
+
+## [1.1.0] - 2026-12-09
+### Adicionado
+- README com instalação, publicação, operação, segurança e roteiro de diagnóstico.
+- Registro explícito de pendências de homologação e dependência dos JSON originais.
+- Checklist de revisão de conformidade com a especificação.
+### Validado
+- Testes automatizados de relacionamentos, buscas exatas/parciais, cores e duplicatas com dados sintéticos.
+### Pendente
+- Diagnóstico da implantação existente e publicação direta: acesso remoto bloqueado neste ambiente.
+- Validação de esquemas reais, volume de produção e GitHub Pages.
+
+## [1.0.0] - 2026-12-09
+### Adicionado
+- Interface HTML/CSS responsiva, filtros geográficos e pesquisa única.
+- Índices Map, relacionamentos HP/CIDADE/VENDA e busca integrada.
+- Cores por situação, tabela paginada, ordenação e seleção de colunas.
+- Manifesto para caminhos JSON/JSON.GZ e testes de regras.
