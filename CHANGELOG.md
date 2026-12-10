@@ -1,3 +1,8 @@
+## [1.5.3] - 2026-12-10
+- Substituídos os totalizadores por QTD_CABLE, QTD_EMTA e QTD_DECODER_HD, nessa ordem.
+- Identificação da versão 1.5.3 no cabeçalho.
+- Preservados filtros, somas por HP único, dados originais e demais recursos.
+
 ## [1.5.2] - 2026-12-10
 - Substituídos os cartões anteriores por três cartões nesta ordem: QTD_PONTO_HFC, QTD_PONTO_GPON, QTD_DECODER_HD.
 - Mantidas as somas filtradas, sem duplicar HP com múltiplas vendas.

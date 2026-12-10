@@ -1,3 +1,7 @@
+# Versão 1.5.3
+
+Totalizadores, da esquerda para a direita: **QTD_CABLE**, **QTD_EMTA**, **QTD_DECODER_HD**. As somas respeitam os filtros de pesquisa e legenda, consideram todas as páginas e contam cada HP uma vez, mesmo com múltiplas vendas. Versão identificada no cabeçalho.
+
 # Consulta Integrada de HP
 
 Dashboard estático para consultar HPs, imóveis, contratos, topologia e disponibilidade técnica/comercial com três bases JSON.
