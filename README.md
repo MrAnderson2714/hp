@@ -54,3 +54,6 @@ A versão contém os arquivos JSON originais do pacote fornecido; não publique 
 Os cartões DECODER HD, PONTO HFC e PONTO GPON somam os campos `HP.QTD_DECODER_HD`, `HP.QTD_PONTO_HFC` e `HP.QTD_PONTO_GPON` somente dos resultados **visíveis após ativar/desativar legendas**, considerando todas as páginas. Cada registro físico de HP é somado uma única vez quando houver múltiplas vendas distintas do mesmo HP. As contagens das legendas representam linhas consolidadas, portanto podem diferir da quantidade de HPs únicos.
 
 A data ATUALIZAÇÃO usa `Last-Modified` da resposta dos JSON ou `updatedAt` em `data/manifest.json`. O horário de publicação não é necessariamente a data de referência do conteúdo da base.
+
+## Versão 1.5.1
+O localizador ignora pontuação na comparação, preservando o conteúdo original apresentado na tabela. Os identificadores exatos continuam exigindo igualdade completa após a remoção dos sinais. Os três totalizadores permanecem inalterados, pois os nomes solicitados para remover e incluir são os mesmos.

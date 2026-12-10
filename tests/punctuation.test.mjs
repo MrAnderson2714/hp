@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {normalizeSearch,search} from '../js/search.js';import {buildModel} from '../js/data.js';
+const model=buildModel({cidade:[{CD_IBGE:'001',UF:'PI',NM_CIDADE:'Teresina'}],hp:[{COD_IBGE:'001',COD_HP:'000123',COD_IMOVEL:'000456',NUM_CONTRATO:'123456',COD_NODE:'GPON-NODE.01',ENDERECO_COMPLETO:'Rua João, 20 (Centro)/PI',IND_DT:'AB:12'}],venda:[{CD_HP:'0001'}]});
+test('pontuação ignorada em pesquisas parciais',()=>{for(const term of ['joao 20 centro/pi','JOÃO, 20 (CENTRO)/PI','GPONNODE01','AB;12'])assert.equal(search(model,'001',term).length,1);});
+test('identificadores exatos ignoram pontuação sem aceitar trechos',()=>{assert.equal(search(model,'001','000.123').length,1);assert.equal(search(model,'001','00012').length,0);assert.equal(search(model,'001','123.456').length,1);assert.equal(search(model,'001','12345').length,0);});
+test('normalização não apaga letras, números ou zeros',()=>{assert.equal(normalizeSearch('00:01/2'), '00012');assert.equal(normalizeSearch('João, (Centro)'), 'JOAO CENTRO');});

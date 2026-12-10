@@ -1,3 +1,8 @@
+## [1.5.1] - 2026-12-10
+- Localizador ignora pontuação, incluindo : ; , . ( ) / e outros símbolos, tanto no termo quanto nos campos consultados.
+- Mantida correspondência integral para contrato, HP e imóvel, sem eliminar zeros à esquerda.
+- Mantidos os três totalizadores QTD_DECODER_HD, QTD_PONTO_HFC e QTD_PONTO_GPON: os dois campos solicitados para remoção e inclusão são idênticos.
+
 ## [1.5.0] - 2026-12-10
 - Totalizadores de QTD_DECODER_HD, QTD_PONTO_HFC e QTD_PONTO_GPON na área de resultados.
 - Totais calculados somente nos registros após filtros de legenda, independentemente da página.
