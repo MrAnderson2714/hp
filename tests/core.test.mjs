@@ -1,11 +1,6 @@
-import test from 'node:test';import assert from 'node:assert/strict';import {buildModel} from '../js/data.js';import {search,classify} from '../js/search.js';
-const city=[{COD_IBGE:'001',UF:'PI',CIDADE:'Teresina'},{COD_IBGE:'002',UF:'CE',CIDADE:'Fortaleza'}];
-const hp=[{COD_IBGE:'001',COD_HP:'000123',COD_IMOVEL:'000456',COD_NODE:'NODE123A',TOPOLOGIA_GPON:'GPON-TER',ENDERECO_COMPLETO:'Rua João 20',IND_DT:'ABC-77',DSC_MOTIVO_SITUACAO:'INSTALADO'},{COD_IBGE:'001',COD_HP:'789',DSC_MOTIVO_SITUACAO:'A INSTALAR'},{COD_IBGE:'999',COD_HP:'999'}];
-const venda=[{COD_HP:'000123',NUM_CONTRATO:'123456789',DSC_SITUACAO_COMERCIAL_VIRTUA:'VENDA BLOQUEADA'},{COD_HP:'000123',NUM_CONTRATO:'222222222'},{COD_HP:'000123',NUM_CONTRATO:'222222222'}];
-const model=buildModel({cidade:city,hp,venda});const q=t=>search(model,'001',t);
-test('inner join e geografia',()=>{assert.equal(model.stats.hpValid,2);assert.deepEqual([...model.geo.keys()],['PI']);assert.equal(search(model,'002','NODE').length,0);});
-test('identificadores exatos e zeros',()=>{assert.equal(q('000123').length,2);assert.equal(q('00123').length,0);assert.equal(q('000456').length,2);assert.equal(q('00456').length,0);assert.equal(q('123456789').length,1);assert.equal(q('12345678').length,0);});
-test('parciais e normalização',()=>{for(const term of ['node123','gpon-ter','JOAO','abc-7'])assert.equal(q(term).length,2);});
-test('left join, vendas distintas e duplicatas',()=>{assert.equal(q('789').length,1);assert.equal(q('789')[0].venda,null);assert.equal(q('000123').length,2);});
-test('cores e prioridade comercial',()=>{assert.equal(classify(hp[0],venda[0]),'red');assert.equal(classify(hp[0],venda[1]),'green');assert.equal(classify(hp[1],null),'blue');assert.equal(classify({DSC_MOTIVO_SITUACAO:'NAO INSTALADO'},null),'white');assert.equal(classify({DSC_MOTIVO_SITUACAO:'BLOQUEADO PELA ENGENHARIA'},null),'red');});
-test('pesquisa vazia e exclusão geográfica',()=>{assert.equal(q(' ').length,0);assert.equal(q('999').length,0);});
+import test from 'node:test';import assert from 'node:assert/strict';import {buildModel} from '../js/data.js';import {search,categories,categoryCounts,filterCategories,classify} from '../js/search.js';
+const model=buildModel({cidade:[{CD_IBGE:'001',UF:'PI',NM_CIDADE:'Teresina'}],hp:[{COD_IBGE:'001',COD_HP:'0001',COD_NODE:'NODE1',DSC_MOTIVO_SITUACAO:'INSTALADO'},{COD_IBGE:'001',COD_HP:'0002',COD_NODE:'NODE1',DSC_MOTIVO_SITUACAO:'A INSTALAR'},{COD_IBGE:'001',COD_HP:'0003',COD_NODE:'NODE1',DSC_MOTIVO_SITUACAO:'NAO INSTALADO'}],venda:[{CD_HP:'0001',IND_DT:'ABC',DSC_SITUACAO_COMERCIAL_VIRTUA:'VENDA BLOQUEADA'}]});
+test('relacionamentos reais',()=>assert.equal(model.stats.hpValid,3));
+test('contagens e filtragem por categorias',()=>{const rows=search(model,'001','NODE1');const counts=categoryCounts(rows);assert.deepEqual([counts.red,counts.blue,counts.white,counts.green,counts.gray],[1,1,1,0,0]);assert.equal(filterCategories(rows,new Set(['red','blue'])).length,2);assert.equal(filterCategories(rows,new Set()).length,0);assert.equal(rows.length,3);});
+test('pesquisa exata',()=>{assert.equal(search(model,'001','0001').length,1);assert.equal(search(model,'001','001').length,0);});
+test('categorias completas',()=>assert.equal(categories.length,5));

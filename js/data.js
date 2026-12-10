@@ -1,34 +1,12 @@
-export const norm = v => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().replace(/\s+/g,' ').toUpperCase();
-export const key = v => String(v ?? '').trim(); // NEVER parse identifiers as numbers
-const aliases = {
- COD_IBGE:['COD_IBGE','CODIGO_IBGE','CD_IBGE','IBGE'], COD_HP:['COD_HP','CODIGO_HP','CD_HP','ID_HP'],
- UF:['UF','SG_UF','SIGLA_UF','ESTADO'], CIDADE:['CIDADE','NOM_CIDADE','NOME_CIDADE','NM_CIDADE','MUNICIPIO','NOM_MUNICIPIO'],
- NUM_CONTRATO:['NUM_CONTRATO','NUMERO_CONTRATO','NR_CONTRATO'], COD_IMOVEL:['COD_IMOVEL','CODIGO_IMOVEL'],
- COD_NODE:['COD_NODE','NODE','CODIGO_NODE'], TOPOLOGIA_GPON:['TOPOLOGIA_GPON'],
- ENDERECO_COMPLETO:['ENDERECO_COMPLETO','ENDERECO','DSC_ENDERECO_COMPLETO'], IND_DT:['IND_DT'],
- DSC_MOTIVO_SITUACAO:['DSC_MOTIVO_SITUACAO'], DSC_SITUACAO_COMERCIAL_VIRTUA:['DSC_SITUACAO_COMERCIAL_VIRTUA']
-};
-export function field(row,name){if(!row)return undefined;const keys=Object.keys(row);for(const alias of aliases[name]||[name]){const actual=keys.find(k=>norm(k)===norm(alias));if(actual!==undefined)return row[actual];}return undefined;}
-export function schema(rows){const names=new Set();for(const row of rows)for(const k of Object.keys(row))names.add(k);return [...names];}
-function extract(raw,role){if(Array.isArray(raw))return raw;if(raw&&typeof raw==='object'){
- const candidates=[role,role.toUpperCase(),'data','dados','records','registros','items','rows','result'];for(const name of candidates){const value=Object.entries(raw).find(([k,v])=>norm(k)===norm(name)&&Array.isArray(v));if(value)return value[1];}
- const arrays=Object.values(raw).filter(Array.isArray);if(arrays.length===1)return arrays[0];
- }throw new Error(`Estrutura da base ${role} não reconhecida: esperado array de objetos.`);}
-async function loadFile(path){const response=await fetch(path,{cache:'no-store'});if(!response.ok)throw Error(`HTTP ${response.status}`);if(path.toLowerCase().endsWith('.gz')){if(!('DecompressionStream' in window))throw Error('Este navegador não oferece suporte a DecompressionStream para .gz');const stream=response.body.pipeThrough(new DecompressionStream('gzip'));return JSON.parse(await new Response(stream).text());}return response.json();}
-export async function loadBases(){let manifest;try{const r=await fetch('./data/manifest.json',{cache:'no-store'});if(r.ok)manifest=await r.json();}catch{}
- const paths=manifest?.bases||{cidade:'./data/cidade.json',hp:'./data/hp.json',venda:'./data/venda.json'};
- const entries=await Promise.all(['cidade','hp','venda'].map(async role=>{const options=Array.isArray(paths[role])?paths[role]:[paths[role]];let last;for(const path of options){if(!path)continue;try{return [role,extract(await loadFile(path),role).filter(v=>v&&typeof v==='object'&&!Array.isArray(v))];}catch(e){last=e;}}throw Error(`Não foi possível carregar ${role} (${options.join(', ')}): ${last?.message||'caminho não configurado'}`);}));return Object.fromEntries(entries);}
+export const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().replace(/\s+/g,' ').toUpperCase();
+export const key=v=>String(v??'').trim();
+const aliases={COD_IBGE:['COD_IBGE','CD_IBGE','CODIGO_IBGE'],COD_HP:['COD_HP','CD_HP','CODIGO_HP'],UF:['UF','SG_UF'],CIDADE:['CIDADE','NM_CIDADE','NOM_CIDADE','NOME_CIDADE','MUNICIPIO'],NUM_CONTRATO:['NUM_CONTRATO','NUMERO_CONTRATO'],COD_IMOVEL:['COD_IMOVEL','CD_IMOVEL'],COD_NODE:['COD_NODE','CD_NODE','NODE'],TOPOLOGIA_GPON:['TOPOLOGIA_GPON'],ENDERECO_COMPLETO:['ENDERECO_COMPLETO','ENDERECO'],IND_DT:['IND_DT'],DSC_MOTIVO_SITUACAO:['DSC_MOTIVO_SITUACAO'],DSC_SITUACAO_COMERCIAL_VIRTUA:['DSC_SITUACAO_COMERCIAL_VIRTUA']};
+export function field(row,name){if(!row)return undefined;for(const alias of aliases[name]||[name]){const k=Object.keys(row).find(k=>norm(k)===norm(alias));if(k!==undefined)return row[k];}return undefined;}
+function extract(raw,role){if(Array.isArray(raw))return raw;for(const name of [role,'data','dados','records','registros','items','rows']){const entry=Object.entries(raw||{}).find(([k,v])=>norm(k)===norm(name)&&Array.isArray(v));if(entry)return entry[1];}const arrays=Object.values(raw||{}).filter(Array.isArray);if(arrays.length===1)return arrays[0];throw Error(`Estrutura inválida em ${role}`);}
+const modificationDates=[];
+async function get(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(`HTTP ${r.status} em ${path}`);if(!path.endsWith('manifest.json')){const modified=r.headers.get('Last-Modified');const parsed=modified?Date.parse(modified):NaN;if(Number.isFinite(parsed))modificationDates.push(parsed);}if(path.endsWith('.gz')){if(!('DecompressionStream'in window))throw Error('Navegador não suporta GZIP');return JSON.parse(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text());}return r.json();}
+export async function loadBases(){let manifest;try{manifest=await get('./data/manifest.json');}catch{}const paths=manifest?.bases||{cidade:['./data/cidade.json'],hp:['./data/hp.json.gz','./data/hp.json'],venda:['./data/venda.json']};const entries=await Promise.all(['cidade','hp','venda'].map(async role=>{let error;for(const path of (Array.isArray(paths[role])?paths[role]:[paths[role]])){try{return [role,extract(await get(path),role).filter(x=>x&&typeof x==='object'&&!Array.isArray(x))];}catch(e){error=e;}}throw Error(`Falha em ${role}: ${error?.message}`);}));return {bases:Object.fromEntries(entries),lastModified:modificationDates.length?new Date(Math.max(...modificationDates)):null,declaredUpdate:manifest?.updatedAt||null};}
 function add(map,k,v){if(!map.has(k))map.set(k,[]);map.get(k).push(v);}
-export function buildModel({cidade,hp,venda}){
- const fields={cidade:schema(cidade),hp:schema(hp),venda:schema(venda)};
- for(const [role,needed] of [['cidade',['COD_IBGE','UF','CIDADE']],['hp',['COD_IBGE','COD_HP']],['venda',['COD_HP']]])for(const f of needed)if(!fields[role].some(k=>(aliases[f]||[f]).some(a=>norm(a)===norm(k))))throw Error(`Campo obrigatório ${role}.${f} ausente. Verifique o esquema e os aliases em js/data.js.`);
- const cities=new Map(),sales=new Map(),hpByCity=new Map();
- for(const c of cidade){const id=key(field(c,'COD_IBGE'));if(id&&!cities.has(id))cities.set(id,c);}
- const seenSales=new Map();for(const v of venda){const id=key(field(v,'COD_HP'));if(!id)continue;const signature=JSON.stringify(Object.keys(v).sort().map(k=>[k,v[k]]));if(!seenSales.has(id))seenSales.set(id,new Set());if(seenSales.get(id).has(signature))continue;seenSales.get(id).add(signature);add(sales,id,v);}
- for(const h of hp){const id=key(field(h,'COD_IBGE'));if(id&&cities.has(id))add(hpByCity,id,h);}
- const geo=new Map();for(const [id,records] of hpByCity){if(!records.length)continue;const c=cities.get(id),uf=norm(field(c,'UF')),name=String(field(c,'CIDADE')??'').trim();if(!uf||!name)continue;if(!geo.has(uf))geo.set(uf,[]);geo.get(uf).push({id,name});}
- for(const list of geo.values())list.sort((a,b)=>a.name.localeCompare(b.name,'pt-BR')||a.id.localeCompare(b.id));
- const columns=['cidade','hp','venda'].flatMap(role=>fields[role].map(name=>({id:`${role}.${name}`,role,name})));
- return {cities,sales,hpByCity,geo,columns,stats:{cidade:cidade.length,hp:hp.length,venda:venda.length,hpValid:[...hpByCity.values()].reduce((n,a)=>n+a.length,0)}};
-}
-export function value(row,col){return row[col.role]?.[col.name];}
+export function buildModel({cidade,hp,venda}){const fields=Object.fromEntries(Object.entries({cidade,hp,venda}).map(([role,rows])=>[role,[...new Set(rows.flatMap(r=>Object.keys(r)))] ]));for(const [role,needed] of [['cidade',['COD_IBGE','UF','CIDADE']],['hp',['COD_IBGE','COD_HP']],['venda',['COD_HP']]])for(const f of needed)if(!fields[role].some(k=>(aliases[f]||[f]).some(a=>norm(k)===norm(a))))throw Error(`Campo obrigatório ${role}.${f} ausente`);
+const cities=new Map(),sales=new Map(),hpByCity=new Map(),seen=new Map();for(const c of cidade){const id=key(field(c,'COD_IBGE'));if(id&&!cities.has(id))cities.set(id,c);}for(const v of venda){const id=key(field(v,'COD_HP'));if(!id)continue;const signature=JSON.stringify(Object.keys(v).sort().map(k=>[k,v[k]]));if(!seen.has(id))seen.set(id,new Set());if(seen.get(id).has(signature))continue;seen.get(id).add(signature);add(sales,id,v);}for(const h of hp){const id=key(field(h,'COD_IBGE'));if(id&&cities.has(id))add(hpByCity,id,h);}const geo=new Map();for(const [id,records] of hpByCity){if(!records.length)continue;const c=cities.get(id),uf=norm(field(c,'UF')),name=String(field(c,'CIDADE')??'').trim();if(!uf||!name)continue;if(!geo.has(uf))geo.set(uf,[]);geo.get(uf).push({id,name});}for(const list of geo.values())list.sort((a,b)=>a.name.localeCompare(b.name,'pt-BR'));const columns=['cidade','hp','venda'].flatMap(role=>fields[role].map(name=>({id:`${role}.${name}`,role,name})));return{cities,sales,hpByCity,geo,columns,stats:{hpValid:[...hpByCity.values()].reduce((a,v)=>a+v.length,0)}};}
+export const value=(row,col)=>row[col.role]?.[col.name];
