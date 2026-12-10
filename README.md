@@ -57,3 +57,6 @@ A data ATUALIZAÇÃO usa `Last-Modified` da resposta dos JSON ou `updatedAt` em 
 
 ## Versão 1.5.1
 O localizador ignora pontuação na comparação, preservando o conteúdo original apresentado na tabela. Os identificadores exatos continuam exigindo igualdade completa após a remoção dos sinais. Os três totalizadores permanecem inalterados, pois os nomes solicitados para remover e incluir são os mesmos.
+
+## Versão 1.5.2
+Totalizadores apresentados da esquerda para a direita: `QTD_PONTO_HFC`, `QTD_PONTO_GPON`, `QTD_DECODER_HD`. Os valores refletem todos os HPs únicos visíveis após os filtros de situação, independentemente da página.

@@ -5,3 +5,7 @@ th[draggable=true]{cursor:grab}th[draggable=true]:active{cursor:grabbing}tbody t
 
 /* v1.5.0 */
 .update-badge{border:1px solid #ffffff55;background:#ffffff15;border-radius:12px;padding:12px 20px;text-align:center;min-width:160px}.update-badge small{display:block;color:#9ed4ff;font-size:10px;letter-spacing:1.4px;font-weight:800}.update-badge strong{display:block;color:white;font-size:19px;margin-top:6px}.summary-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:14px 0 20px;flex-wrap:wrap}.summary-toolbar .legend{margin:0;flex:1}.legend-button{display:inline-flex;align-items:center;gap:7px;border-radius:20px;padding:8px 11px;border:1px solid #d7e2f0;background:white;color:#344760;font-size:11px;font-weight:750}.legend-button.inactive{opacity:.42;text-decoration:line-through}.totals{display:flex;gap:8px;flex-wrap:wrap}.total-card{border:1px solid #dce6f1;border-radius:10px;background:#f8fbff;padding:8px 13px;min-width:112px;text-align:center}.total-card small{display:block;font-size:10px;font-weight:800;color:#64748b}.total-card strong{display:block;margin-top:4px;font-size:18px;color:#143c6c}@media(max-width:700px){.hero{flex-wrap:wrap}.summary-toolbar{align-items:stretch}.totals{width:100%}.total-card{flex:1;min-width:95px}}
+
+/* v1.5.2: largura consistente dos tres totalizadores */
+.totals .total-card{min-width:132px}
+@media(max-width:700px){.totals .total-card{min-width:110px}}

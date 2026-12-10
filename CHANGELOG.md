@@ -1,3 +1,7 @@
+## [1.5.2] - 2026-12-10
+- Substituídos os cartões anteriores por três cartões nesta ordem: QTD_PONTO_HFC, QTD_PONTO_GPON, QTD_DECODER_HD.
+- Mantidas as somas filtradas, sem duplicar HP com múltiplas vendas.
+
 ## [1.5.1] - 2026-12-10
 - Localizador ignora pontuação, incluindo : ; , . ( ) / e outros símbolos, tanto no termo quanto nos campos consultados.
 - Mantida correspondência integral para contrato, HP e imóvel, sem eliminar zeros à esquerda.
