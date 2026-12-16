@@ -1,13 +1,13 @@
 [
   {
     "UF": "RN",
-    "NM_CIDADE": "PARNAMIRIM",
-    "CD_IBGE": 2403251
+    "NM_CIDADE": "NATAL",
+    "CD_IBGE": 2408102
   },
   {
     "UF": "RN",
-    "NM_CIDADE": "NATAL",
-    "CD_IBGE": 2408102
+    "NM_CIDADE": "PARNAMIRIM",
+    "CD_IBGE": 2403251
   },
   {
     "UF": "PE",
@@ -26,11 +26,6 @@
   },
   {
     "UF": "PE",
-    "NM_CIDADE": "RECIFE",
-    "CD_IBGE": 2611606
-  },
-  {
-    "UF": "PE",
     "NM_CIDADE": "JABOATAO DOS GUARARAPES",
     "CD_IBGE": 2607901
   },
@@ -43,6 +38,11 @@
     "UF": "PE",
     "NM_CIDADE": "OLINDA",
     "CD_IBGE": 2609600
+  },
+  {
+    "UF": "PE",
+    "NM_CIDADE": "RECIFE",
+    "CD_IBGE": 2611606
   },
   {
     "UF": "PE",
@@ -76,13 +76,13 @@
   },
   {
     "UF": "CE",
-    "NM_CIDADE": "EUSEBIO",
-    "CD_IBGE": 2304285
+    "NM_CIDADE": "AQUIRAZ",
+    "CD_IBGE": 2301000
   },
   {
     "UF": "CE",
-    "NM_CIDADE": "AQUIRAZ",
-    "CD_IBGE": 2301000
+    "NM_CIDADE": "EUSEBIO",
+    "CD_IBGE": 2304285
   },
   {
     "UF": "PE",
@@ -91,13 +91,13 @@
   },
   {
     "UF": "PB",
-    "NM_CIDADE": "CABEDELO",
-    "CD_IBGE": 2503209
+    "NM_CIDADE": "JOAO PESSOA",
+    "CD_IBGE": 2507507
   },
   {
     "UF": "PB",
-    "NM_CIDADE": "JOAO PESSOA",
-    "CD_IBGE": 2507507
+    "NM_CIDADE": "CABEDELO",
+    "CD_IBGE": 2503209
   },
   {
     "UF": "PB",
