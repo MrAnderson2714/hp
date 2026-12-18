@@ -242,7 +242,7 @@
   {
     "CD_HP": 370047038,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2492808(INS | 07/11/26 | C59260_SHTE-Lojas Proprias), 63/2296626(INS | 21/06/25 | C59260_SHTE-Lojas Proprias), 63/2245088(INS | 09/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2492808(INS | 07/11/26 | C59260_SHTE-Lojas Proprias), 63/2296626(INS | 21/06/25 | C59260_SHTE-Lojas Proprias), 63/2245088(BKL | 09/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 370047042,
@@ -302,7 +302,7 @@
   {
     "CD_HP": 370047156,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2471193(INS | 08/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2265976(DES | 24/03/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2471193(BKL | 08/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2265976(DES | 24/03/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370047162,
@@ -352,7 +352,7 @@
   {
     "CD_HP": 370047266,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2446172(INS | 08/07/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2446172(BKL | 08/07/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370047283,
@@ -482,7 +482,7 @@
   {
     "CD_HP": 370048742,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2509476(BKL | 16/12/26 | C59260_SHTE-Lojas Proprias), 63/2426619(INS | 18/05/26 | C59260_SHTE-Lojas Proprias), 63/2343306(BKL | 23/10/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2509476(INS | 16/12/26 | C59260_SHTE-Lojas Proprias), 63/2426619(INS | 18/05/26 | C59260_SHTE-Lojas Proprias), 63/2343306(BKL | 23/10/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370048757,
@@ -722,7 +722,7 @@
   {
     "CD_HP": 370049581,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2413460(BKL | 15/04/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2413460(INS | 15/04/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370049583,
@@ -992,7 +992,7 @@
   {
     "CD_HP": 370050519,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2467803(INS | 28/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2467803(BKL | 28/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370050520,
@@ -2022,7 +2022,7 @@
   {
     "CD_HP": 370053851,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2281858(INS | 07/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2281858(BKL | 07/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370053858,
@@ -2122,7 +2122,7 @@
   {
     "CD_HP": 370054101,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2412006(BKL | 10/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2345384(INS | 29/10/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2412006(INS | 10/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2345384(BKL | 29/10/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370054106,
@@ -2327,7 +2327,7 @@
   {
     "CD_HP": 370054775,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506094(BKL | 08/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2506094(INS | 08/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 370054797,
@@ -3027,7 +3027,7 @@
   {
     "CD_HP": 370056875,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2325340(INS | 05/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2325340(BKL | 05/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370056881,
@@ -3277,7 +3277,7 @@
   {
     "CD_HP": 370057810,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509204(BKL | 16/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2509204(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370057813,
@@ -3487,7 +3487,7 @@
   {
     "CD_HP": 370058558,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2286817(INS | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2286817(BKL | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370058577,
@@ -3587,7 +3587,7 @@
   {
     "CD_HP": 370059112,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2462798(BKL | 17/08/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2462798(INS | 17/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370059114,
@@ -3637,7 +3637,7 @@
   {
     "CD_HP": 370059299,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2357471(BKL | 28/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2357471(INS | 28/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370059301,
@@ -3732,7 +3732,7 @@
   {
     "CD_HP": 370059488,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2466564(INS | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2288208(BKL | 28/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2466564(INS | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2288208(INS | 28/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370059512,
@@ -3747,7 +3747,7 @@
   {
     "CD_HP": 370059517,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2449236(BKL | 15/07/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2449236(INS | 15/07/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370059525,
@@ -4362,7 +4362,7 @@
   {
     "CD_HP": 370060686,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2465606(INS | 24/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2365237(INS | 19/12/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2465606(BKL | 24/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2365237(INS | 19/12/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 370060687,
@@ -4802,7 +4802,7 @@
   {
     "CD_HP": 370061341,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2280703(INS | 05/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2280703(BKL | 05/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370061343,
@@ -5022,7 +5022,7 @@
   {
     "CD_HP": 370061562,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2460612(INS | 12/08/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2460612(BKL | 12/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370061569,
@@ -5257,7 +5257,7 @@
   {
     "CD_HP": 370061933,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2296065(BKL | 18/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2296065(INS | 18/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370061957,
@@ -5497,7 +5497,7 @@
   {
     "CD_HP": 370062398,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2491208(INS | 03/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2298734(INS | 27/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2491208(BKL | 03/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2298734(INS | 27/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370062407,
@@ -6057,7 +6057,7 @@
   {
     "CD_HP": 370063617,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493251(INS | 07/11/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2493251(BKL | 07/11/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370063624,
@@ -6112,7 +6112,7 @@
   {
     "CD_HP": 370063695,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509077(BKL | 16/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2509077(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370063697,
@@ -6497,7 +6497,7 @@
   {
     "CD_HP": 370064455,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2285519(INS | 20/05/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2285519(BKL | 20/05/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370064461,
@@ -6522,7 +6522,7 @@
   {
     "CD_HP": 370064495,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2297223(INS | 21/06/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2297223(BKL | 21/06/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370064516,
@@ -6537,7 +6537,7 @@
   {
     "CD_HP": 370064531,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2416672(INS | 24/04/26 | C59259_TERE-Lojas Proprias), 63/2365610(BKL | 19/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2416672(INS | 24/04/26 | C59259_TERE-Lojas Proprias), 63/2365610(INS | 19/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370064604,
@@ -6557,7 +6557,7 @@
   {
     "CD_HP": 370064624,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2321361(INS | 25/08/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2321361(BKL | 25/08/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370064644,
@@ -6638,6 +6638,11 @@
     "CD_HP": 370064761,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2409846(INS | 07/04/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
+    "CD_HP": 370064764,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509794(BKL | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370064765,
@@ -6887,7 +6892,7 @@
   {
     "CD_HP": 370065155,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2270988(BKL | 01/04/25 | C52350_AV_PI-SMARTCOM_SE-Canais Exclusivo Empresas)"
+    "IND_DT": "63/2270988(DES | 01/04/25 | C52350_AV_PI-SMARTCOM_SE-Canais Exclusivo Empresas)"
   },
   {
     "CD_HP": 370065188,
@@ -7467,7 +7472,7 @@
   {
     "CD_HP": 370066348,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2397139(BKL | 05/03/26 | C56209_AV_PB-TOP_BRASIL-Porta Porta Indireto)"
+    "IND_DT": "63/2397139(INS | 05/03/26 | C56209_AV_PB-TOP_BRASIL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370066354,
@@ -7812,7 +7817,7 @@
   {
     "CD_HP": 370067106,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2370788(BKL | 06/01/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2370788(INS | 06/01/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370067125,
@@ -8052,7 +8057,7 @@
   {
     "CD_HP": 370067641,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504342(INS | 03/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2504342(BKL | 03/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370067643,
@@ -8093,6 +8098,11 @@
     "CD_HP": 370067732,
     "NR_CONTRATO": 2,
     "IND_DT": "63/2328650(INS | 17/09/25 | C08174089000114_SAC SINERGIA-DAC), 63/2302839(DES | 08/07/25 | C58524_S2S_SOC_08174089003997-DAC)"
+  },
+  {
+    "CD_HP": 370067749,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509620(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370067771,
@@ -8208,6 +8218,11 @@
     "CD_HP": 370068011,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2427356(BKL | 20/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
+    "CD_HP": 370068014,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509832(BKL | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370068049,
@@ -8442,7 +8457,7 @@
   {
     "CD_HP": 370068582,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2286868(BKL | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2286868(INS | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370068583,
@@ -8452,7 +8467,7 @@
   {
     "CD_HP": 370068585,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2406553(BKL | 25/03/26 | C59260_SHTE-Lojas Proprias), 63/2305110(BKL | 10/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2406553(INS | 25/03/26 | C59260_SHTE-Lojas Proprias), 63/2305110(BKL | 10/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370068586,
@@ -8607,7 +8622,7 @@
   {
     "CD_HP": 370068878,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509239(BKL | 16/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2509239(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370068879,
@@ -8632,7 +8647,7 @@
   {
     "CD_HP": 370068910,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2268860(INS | 25/03/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2268860(BKL | 25/03/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 370068912,
@@ -8757,7 +8772,7 @@
   {
     "CD_HP": 370069225,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2350841(INS | 12/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2350841(BKL | 12/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 370069226,
@@ -8911,8 +8926,8 @@
   },
   {
     "CD_HP": 370069394,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2466882(INS | 27/08/26 | C59259_TERE-Lojas Proprias)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509875(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2466882(INS | 27/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370069401,
@@ -9027,7 +9042,7 @@
   {
     "CD_HP": 370069607,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2416249(BKL | 22/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2416249(INS | 22/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370069610,
@@ -9202,7 +9217,7 @@
   {
     "CD_HP": 370069941,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2300887(BKL | 30/06/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2300887(INS | 30/06/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370069948,
@@ -9232,7 +9247,7 @@
   {
     "CD_HP": 370070003,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2467552(BKL | 28/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2342288(INS | 23/10/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2319553(DES | 04/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Indireto)"
+    "IND_DT": "63/2467552(INS | 28/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2342288(INS | 23/10/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2319553(DES | 04/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370070020,
@@ -9567,7 +9582,7 @@
   {
     "CD_HP": 370070521,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2442819(INS | 30/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2442819(BKL | 30/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370070540,
@@ -9772,7 +9787,7 @@
   {
     "CD_HP": 370070893,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2504423(BKL | 03/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2403414(INS | 21/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2504423(INS | 03/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2403414(INS | 21/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370070915,
@@ -9842,7 +9857,7 @@
   {
     "CD_HP": 370071010,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509255(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509255(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370071021,
@@ -10077,7 +10092,7 @@
   {
     "CD_HP": 370071433,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2501165(INS | 26/11/26 | C53909_AV_CE-ALIANCA_SUL-Canais Exclusivo Empresas), 63/2498431(DES | 23/11/26 | C53909_AV_CE-ALIANCA_SUL-Canais Exclusivo Empresas), 63/2229759(INS | 07/11/24 | C54155_AV_PI-M_S_NOGUEIR-Porta Porta Indireto)"
+    "IND_DT": "63/2501165(INS | 26/11/26 | C53909_AV_CE-ALIANCA_SUL-Canais Exclusivo Empresas), 63/2498431(DES | 23/11/26 | C53909_AV_CE-ALIANCA_SUL-Canais Exclusivo Empresas), 63/2229759(BKL | 07/11/24 | C54155_AV_PI-M_S_NOGUEIR-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370071437,
@@ -10502,7 +10517,7 @@
   {
     "CD_HP": 370072156,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2414114(BKL | 16/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2354766(INS | 24/11/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2414114(INS | 16/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2354766(INS | 24/11/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 370072157,
@@ -10837,7 +10852,7 @@
   {
     "CD_HP": 370259891,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2347522(INS | 04/11/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2347522(BKL | 04/11/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370260655,
@@ -11227,7 +11242,7 @@
   {
     "CD_HP": 370277681,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2331928(INS | 24/09/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2331928(BKL | 24/09/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 370277683,
@@ -11397,7 +11412,7 @@
   {
     "CD_HP": 370279539,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2229597(BKL | 06/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2229597(INS | 06/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370279554,
@@ -11932,7 +11947,7 @@
   {
     "CD_HP": 370287255,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2458952(INS | 07/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2458952(BKL | 07/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 370287263,
@@ -12042,7 +12057,7 @@
   {
     "CD_HP": 370288865,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2237646(INS | 09/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2237646(BKL | 09/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370288879,
@@ -12147,7 +12162,7 @@
   {
     "CD_HP": 370289892,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2407096(BKL | 27/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2407096(INS | 27/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370289896,
@@ -12372,7 +12387,7 @@
   {
     "CD_HP": 370294534,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2445702(INS | 07/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2445702(BKL | 07/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 370294567,
@@ -12467,12 +12482,12 @@
   {
     "CD_HP": 370295524,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2289867(BKL | 02/06/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2289867(INS | 02/06/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370295964,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508720(BKL | 15/12/26 | C57371_22116625000156-Ativo)"
+    "IND_DT": "63/2508720(INS | 17/12/26 | C57371_22116625000156-Ativo)"
   },
   {
     "CD_HP": 370295992,
@@ -12555,6 +12570,11 @@
     "IND_DT": "63/2326290(BKL | 08/09/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
+    "CD_HP": 370296471,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509557(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
+  },
+  {
     "CD_HP": 370296479,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2409900(BKL | 06/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
@@ -12566,8 +12586,8 @@
   },
   {
     "CD_HP": 370296501,
-    "NR_CONTRATO": 2,
-    "IND_DT": "63/2393982(INS | 27/02/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2364311(BKL | 16/12/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "NR_CONTRATO": 3,
+    "IND_DT": "63/2509824(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2393982(INS | 27/02/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2364311(BKL | 16/12/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 370296965,
@@ -12747,7 +12767,7 @@
   {
     "CD_HP": 370300216,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2265283(INS | 14/03/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2265283(BKL | 14/03/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 370300248,
@@ -12977,7 +12997,7 @@
   {
     "CD_HP": 370303083,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2454043(INS | 29/07/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo), 63/2404550(BKL | 20/03/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "IND_DT": "63/2454043(INS | 29/07/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo), 63/2404550(INS | 20/03/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 370303107,
@@ -14377,7 +14397,7 @@
   {
     "CD_HP": 371623567,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2434697(INS | 09/06/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2434697(BKL | 09/06/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 371623568,
@@ -14527,7 +14547,7 @@
   {
     "CD_HP": 371690974,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2292698(BKL | 10/06/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2292698(INS | 10/06/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 371694324,
@@ -14577,7 +14597,7 @@
   {
     "CD_HP": 371696869,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2233632(BKL | 23/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2233632(INS | 23/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371696879,
@@ -14627,7 +14647,7 @@
   {
     "CD_HP": 371697103,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2426481(INS | 18/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2426481(BKL | 18/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371697115,
@@ -14652,7 +14672,7 @@
   {
     "CD_HP": 371697143,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505888(BKL | 07/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2505888(INS | 07/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 371697207,
@@ -14847,7 +14867,7 @@
   {
     "CD_HP": 371698031,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2428263(BKL | 21/05/26 | C56512_AV_GO-ALIANCA_SUL-Ativo)"
+    "IND_DT": "63/2428263(INS | 21/05/26 | C56512_AV_GO-ALIANCA_SUL-Ativo)"
   },
   {
     "CD_HP": 371698063,
@@ -15167,7 +15187,7 @@
   {
     "CD_HP": 371738958,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2464766(BKL | 21/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2464766(INS | 21/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371739016,
@@ -15297,7 +15317,7 @@
   {
     "CD_HP": 371789466,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2375429(BKL | 16/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2375429(INS | 16/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371801736,
@@ -15342,7 +15362,7 @@
   {
     "CD_HP": 371802067,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2296561(BKL | 20/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2296561(INS | 20/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371802072,
@@ -15352,7 +15372,7 @@
   {
     "CD_HP": 371802080,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509131(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509131(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 371802111,
@@ -16152,7 +16172,7 @@
   {
     "CD_HP": 371837045,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2331871(BKL | 24/09/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2331871(INS | 24/09/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 371838880,
@@ -16512,7 +16532,7 @@
   {
     "CD_HP": 371847728,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2398631(BKL | 09/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2258724(INS | 20/02/25 | C08174089000114_SAC SINERGIA-DAC)"
+    "IND_DT": "63/2398631(INS | 09/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2258724(INS | 20/02/25 | C08174089000114_SAC SINERGIA-DAC)"
   },
   {
     "CD_HP": 371847795,
@@ -16622,7 +16642,7 @@
   {
     "CD_HP": 371881524,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2390738(BKL | 20/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2390738(INS | 20/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 371881647,
@@ -16682,7 +16702,7 @@
   {
     "CD_HP": 371893934,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2252637(BKL | 01/02/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2252637(INS | 01/02/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 371897874,
@@ -17387,7 +17407,7 @@
   {
     "CD_HP": 372105440,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2413657(BKL | 15/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2413657(INS | 15/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372114819,
@@ -17622,7 +17642,7 @@
   {
     "CD_HP": 372131165,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2509085(BKL | 16/12/26 | C59260_SHTE-Lojas Proprias), 63/2507767(INS | 14/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2509085(INS | 17/12/26 | C59260_SHTE-Lojas Proprias), 63/2507767(INS | 14/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 372131243,
@@ -17817,7 +17837,7 @@
   {
     "CD_HP": 372133533,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509263(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509263(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372133560,
@@ -17932,7 +17952,7 @@
   {
     "CD_HP": 372137506,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2312516(INS | 04/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2311790(DES | 30/07/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2312516(INS | 04/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2311790(BKL | 30/07/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372137508,
@@ -18267,7 +18287,7 @@
   {
     "CD_HP": 372207555,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2445338(INS | 06/07/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2445338(BKL | 06/07/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372208256,
@@ -18282,7 +18302,7 @@
   {
     "CD_HP": 372215172,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228299(INS | 31/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2228299(BKL | 31/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 372215188,
@@ -18397,7 +18417,7 @@
   {
     "CD_HP": 372216160,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2330824(INS | 22/09/25 | C58524_S2S_SOC_08174089003997-DAC), 63/2187363(BKL | 21/05/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2330824(INS | 22/09/25 | C58524_S2S_SOC_08174089003997-DAC), 63/2187363(INS | 21/05/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 372216172,
@@ -18552,7 +18572,7 @@
   {
     "CD_HP": 372217335,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2442088(BKL | 27/06/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2442088(INS | 27/06/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 372217339,
@@ -18657,7 +18677,7 @@
   {
     "CD_HP": 372218068,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2387095(BKL | 10/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2387095(INS | 10/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 372218074,
@@ -19137,7 +19157,7 @@
   {
     "CD_HP": 372223106,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228566(INS | 01/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2228566(BKL | 01/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372223196,
@@ -19487,7 +19507,7 @@
   {
     "CD_HP": 372225512,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2273464(BKL | 08/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2273464(INS | 08/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 372225536,
@@ -19577,7 +19597,7 @@
   {
     "CD_HP": 372225896,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2277656(INS | 24/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2277656(BKL | 24/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372225898,
@@ -20292,7 +20312,7 @@
   {
     "CD_HP": 372298167,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2282935(BKL | 12/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2282935(INS | 12/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372298168,
@@ -20697,7 +20717,7 @@
   {
     "CD_HP": 372318376,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509441(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509441(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372318396,
@@ -20763,6 +20783,11 @@
     "CD_HP": 372318635,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2438730(DES | 29/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 372318639,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509921(BKL | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 372318916,
@@ -20962,7 +20987,7 @@
   {
     "CD_HP": 372354729,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2378762(BKL | 23/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2378762(INS | 23/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372356515,
@@ -21352,7 +21377,7 @@
   {
     "CD_HP": 372420629,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2266808(BKL | 19/03/25 | C57227_08331318000167-Receptivo)"
+    "IND_DT": "63/2266808(DES | 19/03/25 | C57227_08331318000167-Receptivo)"
   },
   {
     "CD_HP": 372420630,
@@ -21742,7 +21767,7 @@
   {
     "CD_HP": 372453300,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2469091(BKL | 01/09/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
+    "IND_DT": "63/2469091(INS | 01/09/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
   },
   {
     "CD_HP": 372453323,
@@ -22512,7 +22537,7 @@
   {
     "CD_HP": 372492348,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2420963(BKL | 05/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2420963(INS | 05/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372492363,
@@ -22697,7 +22722,7 @@
   {
     "CD_HP": 372506082,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2245614(INS | 10/01/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2245614(BKL | 10/01/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 372506086,
@@ -23065,6 +23090,11 @@
     "IND_DT": "63/2245959(INS | 14/01/25 | C08174089000114_SAC SINERGIA-DAC)"
   },
   {
+    "CD_HP": 372525693,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509727(BKL | 17/12/26 | C58645_DALINE_PEREIRA_SANTOS-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 372525794,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2452660(BKL | 23/07/26 | C59260_SHTE-Lojas Proprias)"
@@ -23327,7 +23357,7 @@
   {
     "CD_HP": 372599620,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2507031(BKL | 10/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2507031(INS | 10/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372599624,
@@ -24377,7 +24407,7 @@
   {
     "CD_HP": 372708303,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509182(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509182(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372708306,
@@ -24436,8 +24466,8 @@
   },
   {
     "CD_HP": 372719785,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2185506(BKL | 14/05/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509778(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2185506(BKL | 14/05/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372719787,
@@ -24657,7 +24687,7 @@
   {
     "CD_HP": 372765709,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2432414(INS | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2432414(BKL | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372766663,
@@ -24977,7 +25007,7 @@
   {
     "CD_HP": 372853398,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2408092(BKL | 30/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2408092(INS | 30/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372853400,
@@ -25137,7 +25167,7 @@
   {
     "CD_HP": 372858456,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2220271(BKL | 30/09/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2220271(INS | 30/09/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 372858504,
@@ -25592,7 +25622,7 @@
   {
     "CD_HP": 372969813,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2497923(INS | 18/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2497923(BKL | 18/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 372969829,
@@ -26622,7 +26652,7 @@
   {
     "CD_HP": 373009953,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2427631(BKL | 20/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2427631(INS | 20/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 373009996,
@@ -26782,7 +26812,7 @@
   {
     "CD_HP": 373010692,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2481121(DES | 07/10/26 | C57371_22116625000156-Ativo), 63/2262543(BKL | 06/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2481121(DES | 07/10/26 | C57371_22116625000156-Ativo), 63/2262543(INS | 06/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373010710,
@@ -26917,7 +26947,7 @@
   {
     "CD_HP": 373011774,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504580(INS | 03/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2504580(BKL | 03/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 373011812,
@@ -27235,6 +27265,11 @@
     "IND_DT": "63/2277460(INS | 24/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 373013449,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509654(BKL | 17/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+  },
+  {
     "CD_HP": 373013453,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2231710(DES | 18/11/24 | C58427_73663114001914-Ativo)"
@@ -27252,7 +27287,7 @@
   {
     "CD_HP": 373013465,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2325928(DES | 06/09/25 | C59597_07759538000638-Ativo)"
+    "IND_DT": "63/2325928(BKL | 06/09/25 | C59597_07759538000638-Ativo)"
   },
   {
     "CD_HP": 373013497,
@@ -27337,7 +27372,7 @@
   {
     "CD_HP": 373013986,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2504067(INS | 03/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2418276(BKL | 27/04/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2504067(INS | 03/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2418276(INS | 27/04/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 373014058,
@@ -27362,7 +27397,7 @@
   {
     "CD_HP": 373014447,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505918(INS | 08/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2505918(BKL | 08/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 373014469,
@@ -28082,7 +28117,7 @@
   {
     "CD_HP": 373031827,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2466513(INS | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2466513(BKL | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373031833,
@@ -28277,7 +28312,7 @@
   {
     "CD_HP": 373033604,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2268215(DES | 23/03/25 | C30066_V_GO-VIA_MAIS-Receptivo), 63/2267537(DES | 21/03/25 | C30066_V_GO-VIA_MAIS-Receptivo)"
+    "IND_DT": "63/2268215(BKL | 23/03/25 | C30066_V_GO-VIA_MAIS-Receptivo), 63/2267537(DES | 21/03/25 | C30066_V_GO-VIA_MAIS-Receptivo)"
   },
   {
     "CD_HP": 373033608,
@@ -28738,6 +28773,11 @@
     "CD_HP": 373038128,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2352003(INS | 15/11/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
+    "CD_HP": 373038144,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509662(BKL | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 373038154,
@@ -29657,7 +29697,7 @@
   {
     "CD_HP": 373252641,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2457018(BKL | 03/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2457018(INS | 03/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373252645,
@@ -30112,7 +30152,7 @@
   {
     "CD_HP": 373321128,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2471797(BKL | 09/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2468559(DES | 08/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2471797(INS | 09/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2468559(DES | 08/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373323861,
@@ -30277,7 +30317,7 @@
   {
     "CD_HP": 373336195,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2263647(BKL | 10/03/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2263647(INS | 10/03/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373336200,
@@ -30363,6 +30403,11 @@
     "CD_HP": 373354659,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2195900(INS | 26/06/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 373355537,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509867(BKL | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373356006,
@@ -30572,7 +30617,7 @@
   {
     "CD_HP": 373393678,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2374350(INS | 15/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2367183(DES | 23/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2374350(INS | 15/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2367183(BKL | 23/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373396018,
@@ -30862,7 +30907,7 @@
   {
     "CD_HP": 373413637,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2229538(INS | 06/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2229538(BKL | 06/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373413641,
@@ -31057,7 +31102,7 @@
   {
     "CD_HP": 373467185,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2446946(INS | 10/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2281580(INS | 07/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2446946(INS | 10/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2281580(BKL | 07/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373467187,
@@ -31292,7 +31337,7 @@
   {
     "CD_HP": 373537471,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2469083(INS | 01/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2469083(BKL | 01/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373537472,
@@ -31302,7 +31347,7 @@
   {
     "CD_HP": 373537480,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2407193(BKL | 27/03/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2407193(INS | 27/03/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373537485,
@@ -31372,7 +31417,7 @@
   {
     "CD_HP": 373537660,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2477442(INS | 23/09/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2477442(BKL | 23/09/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373537662,
@@ -31432,7 +31477,7 @@
   {
     "CD_HP": 373558722,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2285217(BKL | 19/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2285217(INS | 19/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373560787,
@@ -31742,7 +31787,7 @@
   {
     "CD_HP": 373580487,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2283877(BKL | 14/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2283877(INS | 14/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373580495,
@@ -31837,7 +31882,7 @@
   {
     "CD_HP": 373580779,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2492786(BKL | 06/11/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2492786(INS | 06/11/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 373580781,
@@ -31882,7 +31927,7 @@
   {
     "CD_HP": 373580943,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2250359(BKL | 25/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2250359(INS | 25/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 373580945,
@@ -32267,7 +32312,7 @@
   {
     "CD_HP": 373581937,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2418578(BKL | 27/04/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2418578(INS | 27/04/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373581943,
@@ -32617,7 +32662,7 @@
   {
     "CD_HP": 373621162,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2284474(INS | 16/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2284474(BKL | 16/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373622056,
@@ -32692,7 +32737,7 @@
   {
     "CD_HP": 373640890,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2320780(BKL | 22/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2320780(DES | 22/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373642173,
@@ -32962,12 +33007,12 @@
   {
     "CD_HP": 373700724,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2207143(BKL | 05/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2207143(INS | 05/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373702148,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2363722(INS | 15/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2363463(BKL | 13/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2363722(BKL | 15/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2363463(BKL | 13/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373702717,
@@ -33077,7 +33122,7 @@
   {
     "CD_HP": 373733656,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2405492(INS | 24/03/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
+    "IND_DT": "63/2405492(BKL | 24/03/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
   },
   {
     "CD_HP": 373734753,
@@ -33232,7 +33277,7 @@
   {
     "CD_HP": 373768418,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2258830(BKL | 19/02/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2258830(INS | 19/02/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 373768599,
@@ -33272,7 +33317,7 @@
   {
     "CD_HP": 373769660,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2282951(BKL | 12/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2282951(INS | 12/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373769674,
@@ -33407,7 +33452,7 @@
   {
     "CD_HP": 373770140,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2259577(BKL | 21/02/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2259577(INS | 21/02/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373770150,
@@ -33712,7 +33757,7 @@
   {
     "CD_HP": 373771034,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2222622(INS | 09/10/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2222622(BKL | 09/10/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 373771044,
@@ -35002,7 +35047,7 @@
   {
     "CD_HP": 373817410,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2208700(INS | 10/08/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
+    "IND_DT": "63/2208700(BKL | 10/08/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373817478,
@@ -35037,7 +35082,7 @@
   {
     "CD_HP": 373817546,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2354812(BKL | 21/11/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2354812(INS | 21/11/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 373817550,
@@ -35127,7 +35172,7 @@
   {
     "CD_HP": 373817796,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2308144(BKL | 21/07/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2308144(INS | 21/07/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 373817808,
@@ -35282,7 +35327,7 @@
   {
     "CD_HP": 373828977,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2378339(INS | 22/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2378339(BKL | 22/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373829063,
@@ -35322,7 +35367,7 @@
   {
     "CD_HP": 373833840,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508690(BKL | 15/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508690(INS | 15/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373833844,
@@ -35367,7 +35412,7 @@
   {
     "CD_HP": 373845285,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2400261(BKL | 12/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2400261(INS | 12/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373845300,
@@ -35427,7 +35472,7 @@
   {
     "CD_HP": 373845771,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2396965(BKL | 05/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2396965(INS | 05/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373847636,
@@ -35557,7 +35602,7 @@
   {
     "CD_HP": 373853420,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2214867(BKL | 05/09/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2214867(INS | 05/09/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 373853476,
@@ -35722,7 +35767,7 @@
   {
     "CD_HP": 373875800,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2183902(BKL | 08/05/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2183902(INS | 08/05/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373875803,
@@ -35842,7 +35887,7 @@
   {
     "CD_HP": 373886250,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2424497(BKL | 13/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2424497(INS | 13/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373886284,
@@ -36057,7 +36102,7 @@
   {
     "CD_HP": 373887018,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2232482(INS | 19/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2232482(BKL | 19/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373887024,
@@ -36267,7 +36312,7 @@
   {
     "CD_HP": 373899633,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2444676(BKL | 03/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2444676(INS | 03/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373899645,
@@ -36617,7 +36662,7 @@
   {
     "CD_HP": 373902512,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2182183(DES | 07/05/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos), 63/2183520(BKL | 07/05/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2182183(DES | 07/05/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos), 63/2183520(INS | 07/05/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373902519,
@@ -36832,7 +36877,7 @@
   {
     "CD_HP": 373933091,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2462089(INS | 14/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2251525(INS | 05/02/25 | C30607_V_SP-SCRIPT_TECNOLOGIA-Ativo)"
+    "IND_DT": "63/2462089(BKL | 14/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2251525(INS | 05/02/25 | C30607_V_SP-SCRIPT_TECNOLOGIA-Ativo)"
   },
   {
     "CD_HP": 373933095,
@@ -37002,7 +37047,7 @@
   {
     "CD_HP": 373933284,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509271(BKL | 16/12/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
+    "IND_DT": "63/2509271(INS | 17/12/26 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
   },
   {
     "CD_HP": 373933293,
@@ -37142,7 +37187,7 @@
   {
     "CD_HP": 373958324,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2466548(BKL | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2278270(INS | 26/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2466548(INS | 26/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2278270(INS | 26/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 373958399,
@@ -37782,7 +37827,7 @@
   {
     "CD_HP": 374020640,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2408661(INS | 31/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2408661(BKL | 31/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 374020642,
@@ -37812,7 +37857,7 @@
   {
     "CD_HP": 374020661,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2321850(INS | 27/08/25 | C59836_BRASILCENTER_COMUNIC-Porta Porta Indireto), 63/2207194(BKL | 05/08/24 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "IND_DT": "63/2321850(INS | 27/08/25 | C59836_BRASILCENTER_COMUNIC-Porta Porta Indireto), 63/2207194(INS | 05/08/24 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 374020665,
@@ -38357,7 +38402,7 @@
   {
     "CD_HP": 374021708,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2433607(BKL | 05/06/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2196575(INS | 25/06/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2433607(INS | 05/06/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2196575(INS | 25/06/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374021761,
@@ -38477,7 +38522,7 @@
   {
     "CD_HP": 374022256,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2284890(DES | 26/05/25 | C30607_V_SP-SCRIPT_TECNOLOGIA-Ativo), 63/2287473(INS | 26/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2284890(DES | 26/05/25 | C30607_V_SP-SCRIPT_TECNOLOGIA-Ativo), 63/2287473(BKL | 26/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374022260,
@@ -39212,7 +39257,7 @@
   {
     "CD_HP": 374054279,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2383570(BKL | 03/02/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2383570(INS | 03/02/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 374054287,
@@ -39457,7 +39502,7 @@
   {
     "CD_HP": 374055360,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2390096(BKL | 19/02/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2390096(INS | 19/02/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374055364,
@@ -39487,7 +39532,7 @@
   {
     "CD_HP": 374056991,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2457972(INS | 05/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2455538(DES | 03/08/26 | C59482_VGX_CONTACT_CENTER_N-Ativo)"
+    "IND_DT": "63/2457972(BKL | 05/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2455538(DES | 03/08/26 | C59482_VGX_CONTACT_CENTER_N-Ativo)"
   },
   {
     "CD_HP": 374057483,
@@ -39502,7 +39547,7 @@
   {
     "CD_HP": 374058377,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2432449(INS | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2254907(INS | 10/02/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2432449(BKL | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2254907(INS | 10/02/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374058407,
@@ -39657,7 +39702,7 @@
   {
     "CD_HP": 374059001,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2363560(BKL | 13/12/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2363560(INS | 13/12/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374059005,
@@ -40797,7 +40842,7 @@
   {
     "CD_HP": 374074823,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2418004(INS | 25/04/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2418004(BKL | 25/04/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374074825,
@@ -40917,7 +40962,7 @@
   {
     "CD_HP": 374075167,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505527(BKL | 07/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2505527(INS | 07/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374075177,
@@ -40972,7 +41017,7 @@
   {
     "CD_HP": 374075297,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2323305(INS | 29/08/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2323305(BKL | 29/08/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 374075303,
@@ -41522,7 +41567,7 @@
   {
     "CD_HP": 374082032,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2456992(INS | 03/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2456992(BKL | 03/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374082044,
@@ -41617,7 +41662,7 @@
   {
     "CD_HP": 374092057,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2268363(INS | 24/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2268363(BKL | 24/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 374092063,
@@ -41672,7 +41717,7 @@
   {
     "CD_HP": 374092546,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2276560(BKL | 17/04/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2276560(INS | 17/04/25 | C57535_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 374092547,
@@ -41682,7 +41727,7 @@
   {
     "CD_HP": 374092548,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2271216(INS | 01/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2271216(BKL | 01/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 374092555,
@@ -41752,7 +41797,7 @@
   {
     "CD_HP": 374092613,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2296073(BKL | 18/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2296073(INS | 18/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374092620,
@@ -41862,7 +41907,7 @@
   {
     "CD_HP": 374097805,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2235600(INS | 30/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2235600(BKL | 30/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374097913,
@@ -41987,7 +42032,7 @@
   {
     "CD_HP": 374100648,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2403503(INS | 19/03/26 | C59260_SHTE-Lojas Proprias), 63/2366160(INS | 22/12/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2403503(BKL | 19/03/26 | C59260_SHTE-Lojas Proprias), 63/2366160(INS | 22/12/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 374100652,
@@ -42122,7 +42167,7 @@
   {
     "CD_HP": 374101594,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2209545(BKL | 14/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2209545(INS | 14/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374101696,
@@ -42307,7 +42352,7 @@
   {
     "CD_HP": 374102413,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2483450(BKL | 09/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2483450(INS | 09/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374102444,
@@ -42482,12 +42527,12 @@
   {
     "CD_HP": 374102963,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2365741(BKL | 19/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2363064(DES | 18/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2365741(INS | 19/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2363064(DES | 18/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374102983,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2403112(BKL | 18/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2207801(INS | 07/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2403112(BKL | 18/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2207801(BKL | 07/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374102997,
@@ -42637,7 +42682,7 @@
   {
     "CD_HP": 374103543,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509123(INS | 16/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2509123(BKL | 16/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 374103579,
@@ -42647,7 +42692,7 @@
   {
     "CD_HP": 374103631,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2432520(BKL | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2432520(INS | 02/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374103633,
@@ -42895,6 +42940,11 @@
     "IND_DT": "63/2436029(INS | 12/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 374131622,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509743(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 374132990,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2283591(DES | 14/05/25 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
@@ -42957,7 +43007,7 @@
   {
     "CD_HP": 374136408,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509115(BKL | 16/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2509115(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 374136426,
@@ -43327,7 +43377,7 @@
   {
     "CD_HP": 374167027,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2286787(INS | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2286094(DES | 22/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2286787(BKL | 23/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2286094(DES | 22/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374168827,
@@ -43382,7 +43432,7 @@
   {
     "CD_HP": 374180644,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2460680(INS | 13/08/26 | C59260_SHTE-Lojas Proprias), 63/2298483(BKL | 24/06/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2460680(INS | 13/08/26 | C59260_SHTE-Lojas Proprias), 63/2298483(INS | 24/06/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 374180648,
@@ -43592,7 +43642,7 @@
   {
     "CD_HP": 374187284,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2418934(BKL | 28/04/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2418934(INS | 28/04/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374187361,
@@ -43732,7 +43782,7 @@
   {
     "CD_HP": 374187963,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2225575(INS | 21/10/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2225575(BKL | 21/10/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374187969,
@@ -44087,7 +44137,7 @@
   {
     "CD_HP": 374226201,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508844(BKL | 15/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508844(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374227027,
@@ -44147,7 +44197,7 @@
   {
     "CD_HP": 374235337,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2379637(INS | 26/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2379637(BKL | 26/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374235369,
@@ -44360,6 +44410,11 @@
     "IND_DT": "63/2459118(INS | 08/08/26 | C58645_DALINE_PEREIRA_SANTOS-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 374239582,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509816(BKL | 17/12/26 | C61172_USBR_ECOSSISTEMAS-Ativo)"
+  },
+  {
     "CD_HP": 374239587,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2400202(INS | 12/03/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
@@ -44562,12 +44617,12 @@
   {
     "CD_HP": 374245861,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2497400(INS | 18/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2446482(INS | 11/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2277370(BKL | 23/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2497400(INS | 18/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2446482(INS | 11/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2277370(INS | 23/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374245862,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2378274(BKL | 22/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2275653(INS | 15/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2378274(INS | 22/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2275653(INS | 15/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374245863,
@@ -44712,7 +44767,7 @@
   {
     "CD_HP": 374245982,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2429626(INS | 25/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2350744(INS | 13/11/25 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2429626(BKL | 25/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2350744(INS | 13/11/25 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 374245985,
@@ -45087,7 +45142,7 @@
   {
     "CD_HP": 374304463,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2375402(BKL | 16/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2375402(INS | 16/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374304467,
@@ -45247,7 +45302,7 @@
   {
     "CD_HP": 374314244,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2376964(INS | 20/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2376964(BKL | 20/01/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374314247,
@@ -46262,7 +46317,7 @@
   {
     "CD_HP": 374383862,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2431833(INS | 02/06/26 | C59259_TERE-Lojas Proprias), 63/2234191(BKL | 26/11/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2431833(INS | 02/06/26 | C59259_TERE-Lojas Proprias), 63/2234191(INS | 26/11/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374383875,
@@ -46307,7 +46362,7 @@
   {
     "CD_HP": 374383957,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2398070(BKL | 07/03/26 | C57227_08331318000167-Receptivo)"
+    "IND_DT": "63/2398070(INS | 07/03/26 | C57227_08331318000167-Receptivo)"
   },
   {
     "CD_HP": 374384034,
@@ -46402,7 +46457,7 @@
   {
     "CD_HP": 374402845,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2461406(BKL | 13/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2461406(INS | 13/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374402855,
@@ -46417,7 +46472,7 @@
   {
     "CD_HP": 374402875,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508950(BKL | 16/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2508950(INS | 17/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 374404101,
@@ -47167,7 +47222,7 @@
   {
     "CD_HP": 374461065,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2433593(BKL | 05/06/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2433593(INS | 05/06/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 374461498,
@@ -48202,7 +48257,7 @@
   {
     "CD_HP": 374612922,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2465649(INS | 24/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2465649(BKL | 24/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374612925,
@@ -48402,7 +48457,7 @@
   {
     "CD_HP": 374621879,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228671(BKL | 01/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2228671(INS | 01/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 374622572,
@@ -48672,7 +48727,7 @@
   {
     "CD_HP": 374672268,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509492(BKL | 15/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2509492(INS | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 374674958,
@@ -49287,7 +49342,7 @@
   {
     "CD_HP": 374803396,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2459479(DES | 11/08/26 | C59259_TERE-Lojas Proprias), 63/2460108(BKL | 11/08/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2459479(DES | 11/08/26 | C59259_TERE-Lojas Proprias), 63/2460108(INS | 11/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 374805716,
@@ -49427,7 +49482,7 @@
   {
     "CD_HP": 374834892,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2461805(INS | 17/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2404038(BKL | 20/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2461805(INS | 17/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2404038(INS | 20/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 374835354,
@@ -49512,7 +49567,7 @@
   {
     "CD_HP": 374851228,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2503613(BKL | 01/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2503613(INS | 01/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 374851237,
@@ -49982,7 +50037,7 @@
   {
     "CD_HP": 374999052,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2377600(BKL | 21/01/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2377600(INS | 21/01/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 374999053,
@@ -50102,7 +50157,7 @@
   {
     "CD_HP": 375018334,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2462429(BKL | 15/08/26 | C58524_S2S_SOC_08174089003997-DAC)"
+    "IND_DT": "63/2462429(INS | 15/08/26 | C58524_S2S_SOC_08174089003997-DAC)"
   },
   {
     "CD_HP": 375019003,
@@ -50142,7 +50197,7 @@
   {
     "CD_HP": 375022634,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2360294(INS | 06/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2229279(INS | 05/11/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2360294(INS | 06/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2229279(BKL | 05/11/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 375023557,
@@ -50202,7 +50257,7 @@
   {
     "CD_HP": 375044091,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2269610(BKL | 27/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2269610(INS | 27/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 375044733,
@@ -50212,7 +50267,7 @@
   {
     "CD_HP": 375045216,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2457522(BKL | 04/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2296499(INS | 20/06/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2457522(INS | 04/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2296499(INS | 20/06/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 375046444,
@@ -50287,7 +50342,7 @@
   {
     "CD_HP": 375056193,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2320560(INS | 22/08/25 | C30066_V_GO-VIA_MAIS-Receptivo)"
+    "IND_DT": "63/2320560(BKL | 22/08/25 | C30066_V_GO-VIA_MAIS-Receptivo)"
   },
   {
     "CD_HP": 375056386,
@@ -50552,7 +50607,7 @@
   {
     "CD_HP": 375110404,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2411778(INS | 10/04/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2271143(BKL | 01/04/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2411778(INS | 10/04/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2271143(INS | 01/04/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 375110407,
@@ -50722,7 +50777,7 @@
   {
     "CD_HP": 375165436,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2352674(INS | 17/11/25 | C59259_TERE-Lojas Proprias), 63/2209570(DES | 16/08/24 | C57230_11210087000148-Ativo)"
+    "IND_DT": "63/2352674(BKL | 17/11/25 | C59259_TERE-Lojas Proprias), 63/2209570(DES | 16/08/24 | C57230_11210087000148-Ativo)"
   },
   {
     "CD_HP": 375167492,
@@ -51232,7 +51287,7 @@
   {
     "CD_HP": 375453442,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508593(BKL | 15/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2508593(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 375453449,
@@ -51682,7 +51737,7 @@
   {
     "CD_HP": 375520889,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509166(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509166(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 375520892,
@@ -51767,7 +51822,7 @@
   {
     "CD_HP": 375531132,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2489971(INS | 29/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2489971(BKL | 29/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 375533045,
@@ -51957,7 +52012,7 @@
   {
     "CD_HP": 375798412,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508704(BKL | 15/12/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+    "IND_DT": "63/2508704(DES | 17/12/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
   },
   {
     "CD_HP": 375798441,
@@ -53602,7 +53657,7 @@
   {
     "CD_HP": 376073527,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2367558(INS | 24/12/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2367558(BKL | 24/12/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 376073669,
@@ -53917,7 +53972,7 @@
   {
     "CD_HP": 376076453,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2243964(INS | 06/01/25 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2243964(BKL | 06/01/25 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 376076455,
@@ -53997,7 +54052,7 @@
   {
     "CD_HP": 376076895,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508089(INS | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508089(BKL | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 376076901,
@@ -54292,12 +54347,12 @@
   {
     "CD_HP": 376098390,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509174(BKL | 16/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2509174(INS | 17/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 376098697,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2456747(INS | 01/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2456747(BKL | 01/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 376101030,
@@ -54987,7 +55042,7 @@
   {
     "CD_HP": 376217630,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506264(BKL | 08/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2506264(INS | 08/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 376217640,
@@ -55017,7 +55072,7 @@
   {
     "CD_HP": 376217659,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2442150(INS | 27/06/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2442150(BKL | 27/06/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 376217667,
@@ -55072,7 +55127,7 @@
   {
     "CD_HP": 376219684,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2506531(BKL | 09/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2361223(BKL | 09/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2506531(INS | 09/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2361223(BKL | 09/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 376219690,
@@ -55203,6 +55258,11 @@
     "CD_HP": 376227104,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2405956(INS | 25/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 376230503,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509646(BKL | 17/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 376230542,
@@ -55692,7 +55752,7 @@
   {
     "CD_HP": 376341837,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2430721(INS | 27/05/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2430721(BKL | 27/05/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 376341843,
@@ -56207,7 +56267,7 @@
   {
     "CD_HP": 376454259,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2286191(INS | 21/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2286191(BKL | 21/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 376454275,
@@ -57417,7 +57477,7 @@
   {
     "CD_HP": 376703606,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2248150(BKL | 18/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2248150(INS | 18/01/25 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 376706396,
@@ -58567,7 +58627,7 @@
   {
     "CD_HP": 376803431,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2480079(INS | 30/09/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2480079(BKL | 30/09/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 376803435,
@@ -58632,7 +58692,7 @@
   {
     "CD_HP": 376815887,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2303436(INS | 08/07/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos), 63/2249083(INS | 22/01/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2303436(INS | 08/07/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos), 63/2249083(BKL | 22/01/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 376815888,
@@ -59112,12 +59172,12 @@
   {
     "CD_HP": 376871655,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509220(BKL | 16/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2509220(INS | 16/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 376871673,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2229252(BKL | 05/11/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2229252(INS | 05/11/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 376871674,
@@ -59917,7 +59977,7 @@
   {
     "CD_HP": 377015708,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2256829(BKL | 13/02/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2256829(INS | 13/02/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 377018733,
@@ -60187,7 +60247,7 @@
   {
     "CD_HP": 377072515,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2353700(DES | 26/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2347859(BKL | 05/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2353700(DES | 26/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2347859(DES | 05/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 377075707,
@@ -60737,7 +60797,7 @@
   {
     "CD_HP": 377226423,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2278040(BKL | 25/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2278040(INS | 25/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377227056,
@@ -61007,7 +61067,7 @@
   {
     "CD_HP": 377378658,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2452733(BKL | 24/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2452733(INS | 24/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377378668,
@@ -61082,7 +61142,7 @@
   {
     "CD_HP": 377383881,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2460590(INS | 12/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2460590(BKL | 12/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377383892,
@@ -61172,7 +61232,7 @@
   {
     "CD_HP": 377384331,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2407843(INS | 28/03/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2407843(BKL | 28/03/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 377385600,
@@ -61362,7 +61422,7 @@
   {
     "CD_HP": 377430675,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2270848(BKL | 31/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2270848(INS | 31/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 377430676,
@@ -62002,7 +62062,7 @@
   {
     "CD_HP": 377531762,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2494924(BKL | 11/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2494924(INS | 11/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377532584,
@@ -62665,6 +62725,11 @@
     "IND_DT": "63/2266247(INS | 20/03/25 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
+    "CD_HP": 377585164,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509590(INS | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 377585462,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2390371(INS | 19/02/26 | C59259_TERE-Lojas Proprias)"
@@ -62842,7 +62907,7 @@
   {
     "CD_HP": 377618641,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2305951(INS | 13/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2305951(BKL | 13/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 377619691,
@@ -62882,7 +62947,7 @@
   {
     "CD_HP": 377625506,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2503524(BKL | 01/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2503524(INS | 01/12/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 377625794,
@@ -63302,7 +63367,7 @@
   {
     "CD_HP": 377658116,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2330107(INS | 19/09/25 | C51619_AV_CE-SELF_COMERC-Agente Autorizado), 63/2272166(INS | 04/04/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2330107(INS | 19/09/25 | C51619_AV_CE-SELF_COMERC-Agente Autorizado), 63/2272166(BKL | 04/04/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377659246,
@@ -63322,7 +63387,7 @@
   {
     "CD_HP": 377664636,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2509530(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2329427(INS | 20/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2509530(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2329427(INS | 20/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377666107,
@@ -63977,7 +64042,7 @@
   {
     "CD_HP": 377814710,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2466637(BKL | 26/08/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2466637(INS | 26/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 377816972,
@@ -64242,7 +64307,7 @@
   {
     "CD_HP": 377866498,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2408645(BKL | 31/03/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2408645(INS | 31/03/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 377866501,
@@ -64312,7 +64377,7 @@
   {
     "CD_HP": 377866544,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2356939(BKL | 27/11/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2356939(INS | 27/11/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 377866549,
@@ -64721,8 +64786,8 @@
   },
   {
     "CD_HP": 377881360,
-    "NR_CONTRATO": 2,
-    "IND_DT": "63/2281602(BKL | 07/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2245541(INS | 13/01/25 | C59260_SHTE-Lojas Proprias)"
+    "NR_CONTRATO": 3,
+    "IND_DT": "63/2509735(BKL | 17/12/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos), 63/2281602(BKL | 07/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2245541(INS | 13/01/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 377881363,
@@ -64747,7 +64812,7 @@
   {
     "CD_HP": 377881829,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2418969(BKL | 28/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 63/2208425(INS | 10/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2418969(INS | 28/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 63/2208425(INS | 10/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 377887234,
@@ -66112,7 +66177,7 @@
   {
     "CD_HP": 378079396,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2497958(INS | 18/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2253897(INS | 06/02/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2497958(BKL | 18/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2253897(INS | 06/02/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378079405,
@@ -66167,7 +66232,7 @@
   {
     "CD_HP": 378079478,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2211345(BKL | 22/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2211345(INS | 22/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378079480,
@@ -66867,7 +66932,7 @@
   {
     "CD_HP": 378208055,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2463395(INS | 18/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2463395(BKL | 18/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 378210190,
@@ -67237,7 +67302,7 @@
   {
     "CD_HP": 378314655,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2207763(BKL | 07/08/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
+    "IND_DT": "63/2207763(INS | 07/08/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378319172,
@@ -67262,7 +67327,7 @@
   {
     "CD_HP": 378324604,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2277141(BKL | 22/04/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2277141(INS | 22/04/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 378324613,
@@ -67277,7 +67342,7 @@
   {
     "CD_HP": 378327357,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2235040(BKL | 28/11/24 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2235040(INS | 28/11/24 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 378327458,
@@ -69257,7 +69322,7 @@
   {
     "CD_HP": 378674523,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2219109(BKL | 24/09/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2219109(INS | 24/09/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378674528,
@@ -70352,7 +70417,7 @@
   {
     "CD_HP": 378935182,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2233942(INS | 25/11/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado), 63/2197660(INS | 29/06/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2233942(BKL | 25/11/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado), 63/2197660(INS | 29/06/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378935395,
@@ -70597,7 +70662,7 @@
   {
     "CD_HP": 378966850,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2428239(INS | 21/05/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2428239(BKL | 21/05/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 378966865,
@@ -70702,7 +70767,7 @@
   {
     "CD_HP": 378969023,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2459533(BKL | 10/08/26 | C57227_08331318000167-Receptivo)"
+    "IND_DT": "63/2459533(INS | 10/08/26 | C57227_08331318000167-Receptivo)"
   },
   {
     "CD_HP": 378969025,
@@ -70762,7 +70827,7 @@
   {
     "CD_HP": 378972870,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2202206(BKL | 17/07/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2202206(INS | 17/07/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378973639,
@@ -70832,7 +70897,7 @@
   {
     "CD_HP": 378985471,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2262519(INS | 06/03/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2262519(BKL | 06/03/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 378985473,
@@ -70897,7 +70962,7 @@
   {
     "CD_HP": 379012840,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2432848(BKL | 03/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2417555(DES | 02/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2432848(INS | 03/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2417555(DES | 02/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379012842,
@@ -71067,7 +71132,7 @@
   {
     "CD_HP": 379052830,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2282838(BKL | 10/05/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2282838(INS | 10/05/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 379055487,
@@ -71247,7 +71312,7 @@
   {
     "CD_HP": 379086761,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2468591(INS | 31/08/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2216770(INS | 16/09/24 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+    "IND_DT": "63/2468591(BKL | 31/08/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2216770(INS | 16/09/24 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
   },
   {
     "CD_HP": 379090710,
@@ -71782,7 +71847,7 @@
   {
     "CD_HP": 379202635,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2238448(BKL | 11/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2237697(BKL | 09/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2238448(INS | 11/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2237697(BKL | 09/12/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379203063,
@@ -71962,7 +72027,7 @@
   {
     "CD_HP": 379251024,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2347182(INS | 04/11/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2347182(BKL | 04/11/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 379253209,
@@ -72172,7 +72237,7 @@
   {
     "CD_HP": 379302762,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2477205(INS | 23/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2477205(BKL | 23/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379303118,
@@ -72592,7 +72657,7 @@
   {
     "CD_HP": 379368066,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508240(BKL | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508240(INS | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379368150,
@@ -72858,6 +72923,11 @@
     "CD_HP": 379448197,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2285454(DES | 28/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 379453835,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509760(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 379454760,
@@ -73137,7 +73207,7 @@
   {
     "CD_HP": 379528517,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2303649(INS | 07/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2303649(BKL | 07/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 379528518,
@@ -73757,7 +73827,7 @@
   {
     "CD_HP": 379653559,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2199361(BKL | 05/07/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2199361(INS | 05/07/24 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 379656361,
@@ -74142,7 +74212,7 @@
   {
     "CD_HP": 379770163,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508682(BKL | 15/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508682(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379771432,
@@ -74162,7 +74232,7 @@
   {
     "CD_HP": 379775293,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2277702(BKL | 24/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2277702(INS | 24/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379775460,
@@ -74282,7 +74352,7 @@
   {
     "CD_HP": 379811224,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2484341(INS | 13/10/26 | C46605_V_RN-VNA_TELECO-Porta Porta Indireto), 63/2481172(DES | 07/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2477957(DES | 30/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2484341(BKL | 13/10/26 | C46605_V_RN-VNA_TELECO-Porta Porta Indireto), 63/2481172(DES | 07/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2477957(DES | 30/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379811300,
@@ -74302,7 +74372,7 @@
   {
     "CD_HP": 379816956,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509093(BKL | 16/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2509093(INS | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 379818359,
@@ -75282,7 +75352,7 @@
   {
     "CD_HP": 379936478,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508488(BKL | 15/12/26 | C30066_V_GO-VIA_MAIS-Receptivo)"
+    "IND_DT": "63/2508488(INS | 17/12/26 | C30066_V_GO-VIA_MAIS-Receptivo)"
   },
   {
     "CD_HP": 379936485,
@@ -75387,7 +75457,7 @@
   {
     "CD_HP": 379936519,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508151(BKL | 14/12/26 | C30066_V_GO-VIA_MAIS-Receptivo)"
+    "IND_DT": "63/2508151(INS | 14/12/26 | C30066_V_GO-VIA_MAIS-Receptivo)"
   },
   {
     "CD_HP": 379936521,
@@ -75797,7 +75867,7 @@
   {
     "CD_HP": 380044766,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2459576(BKL | 10/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2251126(INS | 05/02/25 | NAO INFORMADO-Porta Porta Indireto)"
+    "IND_DT": "63/2459576(INS | 10/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2251126(INS | 05/02/25 | NAO INFORMADO-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380044831,
@@ -76022,7 +76092,7 @@
   {
     "CD_HP": 380070367,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2500924(BKL | 25/11/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2500924(INS | 25/11/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 380070368,
@@ -76437,7 +76507,7 @@
   {
     "CD_HP": 380078075,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2469148(INS | 01/09/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2469148(BKL | 01/09/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 380078079,
@@ -76632,7 +76702,7 @@
   {
     "CD_HP": 380109666,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2447403(BKL | 10/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2447403(INS | 10/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 380109667,
@@ -77377,7 +77447,7 @@
   {
     "CD_HP": 380204049,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2273138(BKL | 08/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2273138(INS | 08/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380204070,
@@ -77762,7 +77832,7 @@
   {
     "CD_HP": 380275649,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493677(INS | 09/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2493677(BKL | 09/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380279625,
@@ -77772,7 +77842,7 @@
   {
     "CD_HP": 380280358,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2409021(INS | 01/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2409021(BKL | 01/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380281830,
@@ -77867,7 +77937,7 @@
   {
     "CD_HP": 380312568,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504857(INS | 04/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2504857(BKL | 04/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 380312575,
@@ -77912,7 +77982,7 @@
   {
     "CD_HP": 380315629,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228558(BKL | 01/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2228558(INS | 01/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 380315653,
@@ -78557,7 +78627,7 @@
   {
     "CD_HP": 380385015,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508283(BKL | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508283(INS | 14/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380385017,
@@ -78872,7 +78942,7 @@
   {
     "CD_HP": 380418054,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2287520(INS | 26/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2287520(BKL | 26/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380418056,
@@ -79357,7 +79427,7 @@
   {
     "CD_HP": 380481072,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2272867(INS | 07/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2272867(BKL | 07/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380481090,
@@ -79487,7 +79557,7 @@
   {
     "CD_HP": 380540172,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2375925(BKL | 17/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2231141(INS | 13/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2375925(INS | 17/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2231141(INS | 13/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380540840,
@@ -79597,7 +79667,7 @@
   {
     "CD_HP": 380561547,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2400962(INS | 13/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2400962(BKL | 13/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380561812,
@@ -79632,7 +79702,7 @@
   {
     "CD_HP": 380568070,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2355177(BKL | 22/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2355177(INS | 22/11/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 380568945,
@@ -80022,7 +80092,7 @@
   {
     "CD_HP": 380740445,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2363994(INS | 16/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2211655(BKL | 23/08/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2363994(INS | 16/12/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2211655(INS | 23/08/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 380746138,
@@ -80257,7 +80327,7 @@
   {
     "CD_HP": 380837466,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2440778(INS | 24/06/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2440778(BKL | 24/06/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 380837963,
@@ -80452,7 +80522,7 @@
   {
     "CD_HP": 380857685,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2302740(BKL | 03/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2302740(INS | 03/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 380859272,
@@ -81007,7 +81077,7 @@
   {
     "CD_HP": 380958351,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2285233(BKL | 19/05/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2285233(INS | 19/05/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 380959084,
@@ -81117,7 +81187,7 @@
   {
     "CD_HP": 380998194,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2245835(BKL | 11/01/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2245835(INS | 11/01/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 380998613,
@@ -81372,7 +81442,7 @@
   {
     "CD_HP": 381039333,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2279144(BKL | 29/04/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2279144(INS | 29/04/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 381043411,
@@ -81472,7 +81542,7 @@
   {
     "CD_HP": 381062158,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2442339(BKL | 27/06/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2442339(INS | 27/06/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 381062455,
@@ -82297,7 +82367,7 @@
   {
     "CD_HP": 381277751,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2244731(INS | 08/01/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2244731(BKL | 08/01/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 381278605,
@@ -82655,9 +82725,14 @@
     "IND_DT": "63/2396159(DES | 09/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 381387563,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509859(BKL | 17/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+  },
+  {
     "CD_HP": 381388191,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2396515(INS | 04/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2396515(BKL | 04/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 381417705,
@@ -82967,7 +83042,7 @@
   {
     "CD_HP": 381561616,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2313776(INS | 05/08/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2313776(BKL | 05/08/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 381561630,
@@ -83512,7 +83587,7 @@
   {
     "CD_HP": 381626885,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2356408(INS | 26/11/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2270929(INS | 31/03/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2356408(INS | 26/11/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2270929(BKL | 31/03/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 381627005,
@@ -83657,7 +83732,7 @@
   {
     "CD_HP": 381665398,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2331812(BKL | 24/09/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2331812(INS | 24/09/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 381665926,
@@ -83682,7 +83757,7 @@
   {
     "CD_HP": 381675270,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2321230(BKL | 25/08/25 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2321230(INS | 25/08/25 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 381676759,
@@ -84457,7 +84532,7 @@
   {
     "CD_HP": 382120022,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509212(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509212(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382122238,
@@ -84872,7 +84947,7 @@
   {
     "CD_HP": 382533300,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2495440(BKL | 12/11/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2495440(INS | 12/11/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 382536318,
@@ -84902,7 +84977,7 @@
   {
     "CD_HP": 382556787,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2468125(INS | 29/08/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2468125(BKL | 29/08/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 382557500,
@@ -85002,7 +85077,7 @@
   {
     "CD_HP": 382594651,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2419841(BKL | 30/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2419841(INS | 30/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382594681,
@@ -85117,7 +85192,7 @@
   {
     "CD_HP": 382624344,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2274967(BKL | 12/04/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2274967(INS | 12/04/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 382627572,
@@ -85172,7 +85247,7 @@
   {
     "CD_HP": 382667589,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508771(BKL | 15/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2508771(INS | 17/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 382667997,
@@ -85632,7 +85707,7 @@
   {
     "CD_HP": 382758630,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1121499(BKL | 29/07/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1121499(INS | 29/07/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382763329,
@@ -85777,7 +85852,7 @@
   {
     "CD_HP": 382798636,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1119184(INS | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1119184(BKL | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382798656,
@@ -86007,7 +86082,7 @@
   {
     "CD_HP": 382799784,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1102737(INS | 02/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1102737(BKL | 02/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382799798,
@@ -86113,6 +86188,11 @@
     "CD_HP": 382800066,
     "NR_CONTRATO": 2,
     "IND_DT": "69/1143085(BKL | 18/06/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1139479(INS | 29/04/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+  },
+  {
+    "CD_HP": 382800068,
+    "NR_CONTRATO": 1,
+    "IND_DT": "69/1152351(BKL | 17/12/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382800116,
@@ -86382,7 +86462,7 @@
   {
     "CD_HP": 382800876,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1151720(BKL | 07/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "69/1151720(INS | 07/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 382800886,
@@ -86767,7 +86847,7 @@
   {
     "CD_HP": 382801976,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1134434(INS | 06/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1134434(BKL | 06/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382801978,
@@ -86802,7 +86882,7 @@
   {
     "CD_HP": 382802046,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1152297(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 69/1116193(INS | 03/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1152297(INS | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 69/1116193(INS | 03/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382802050,
@@ -86922,7 +87002,7 @@
   {
     "CD_HP": 382802268,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1152327(BKL | 16/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
+    "IND_DT": "69/1152327(INS | 17/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382802270,
@@ -87012,7 +87092,7 @@
   {
     "CD_HP": 382802496,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1126300(BKL | 09/10/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1126300(INS | 09/10/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382802498,
@@ -87112,7 +87192,7 @@
   {
     "CD_HP": 382802774,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1139215(INS | 17/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1139215(BKL | 17/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382802776,
@@ -87212,7 +87292,7 @@
   {
     "CD_HP": 382803042,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1130480(BKL | 12/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1130480(INS | 12/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382803058,
@@ -87552,7 +87632,7 @@
   {
     "CD_HP": 382803927,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1151924(INS | 11/12/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1151924(BKL | 11/12/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382803941,
@@ -87672,7 +87752,7 @@
   {
     "CD_HP": 382804287,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1129074(BKL | 21/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1129074(INS | 21/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382804303,
@@ -88307,7 +88387,7 @@
   {
     "CD_HP": 382806174,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1151878(INS | 10/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto), 69/1140450(INS | 07/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1151878(BKL | 10/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto), 69/1140450(INS | 07/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382806212,
@@ -88317,7 +88397,7 @@
   {
     "CD_HP": 382806264,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1103660(BKL | 20/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1103660(INS | 20/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382806268,
@@ -88877,7 +88957,7 @@
   {
     "CD_HP": 382808118,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1132652(INS | 16/01/26 | C57227_08331318000167-Receptivo), 69/1115901(BKL | 28/04/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1132652(INS | 16/01/26 | C57227_08331318000167-Receptivo), 69/1115901(INS | 28/04/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382808122,
@@ -89457,7 +89537,7 @@
   {
     "CD_HP": 382811312,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1145258(INS | 30/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1145258(BKL | 30/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382811330,
@@ -89530,6 +89610,11 @@
     "IND_DT": "69/1151576(INS | 05/12/26 | C59656_JANE_MARIA_CRUZ-Ativo), 69/1116886(INS | 14/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 382811486,
+    "NR_CONTRATO": 1,
+    "IND_DT": "69/1152343(BKL | 17/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 382811498,
     "NR_CONTRATO": 1,
     "IND_DT": "69/1151347(INS | 02/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
@@ -89552,7 +89637,7 @@
   {
     "CD_HP": 382811520,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1137450(BKL | 17/03/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1137450(INS | 17/03/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382811522,
@@ -89587,7 +89672,7 @@
   {
     "CD_HP": 382811634,
     "NR_CONTRATO": 3,
-    "IND_DT": "69/1147820(BKL | 17/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1128507(INS | 12/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1110047(DES | 21/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1147820(INS | 17/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1128507(INS | 12/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1110047(DES | 21/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382811666,
@@ -89827,7 +89912,7 @@
   {
     "CD_HP": 382812270,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1118579(BKL | 06/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1118579(INS | 06/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382812272,
@@ -90417,17 +90502,17 @@
   {
     "CD_HP": 382813986,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1123726(INS | 01/09/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1123726(BKL | 01/09/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382814060,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1136143(INS | 27/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1136143(BKL | 27/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382814072,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1148214(INS | 23/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1117203(INS | 19/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1148214(BKL | 23/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1117203(INS | 19/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382814076,
@@ -91732,7 +91817,7 @@
   {
     "CD_HP": 382940748,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1152289(BKL | 16/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
+    "IND_DT": "69/1152289(INS | 17/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382941124,
@@ -91972,7 +92057,7 @@
   {
     "CD_HP": 382976847,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1141201(BKL | 18/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1141201(INS | 18/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382976861,
@@ -92262,7 +92347,7 @@
   {
     "CD_HP": 382977905,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1149644(BKL | 03/11/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1149644(INS | 03/11/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382977921,
@@ -93232,7 +93317,7 @@
   {
     "CD_HP": 382980989,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1108395(INS | 27/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1108395(BKL | 27/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382980997,
@@ -93977,7 +94062,7 @@
   {
     "CD_HP": 382983209,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1119338(DES | 24/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1119362(INS | 24/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1119338(DES | 24/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1119362(BKL | 24/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382983221,
@@ -94082,7 +94167,7 @@
   {
     "CD_HP": 382983457,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1133802(BKL | 29/01/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1133802(INS | 29/01/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382983463,
@@ -94107,7 +94192,7 @@
   {
     "CD_HP": 382983609,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1126075(BKL | 07/10/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1126075(INS | 07/10/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382983611,
@@ -94187,7 +94272,7 @@
   {
     "CD_HP": 382983735,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1140060(INS | 30/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1140060(BKL | 30/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382983741,
@@ -94527,7 +94612,7 @@
   {
     "CD_HP": 382984755,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1126474(BKL | 11/10/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1126474(INS | 11/10/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382984759,
@@ -95337,7 +95422,7 @@
   {
     "CD_HP": 382987221,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1118366(BKL | 03/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1118366(INS | 03/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382987235,
@@ -95547,7 +95632,7 @@
   {
     "CD_HP": 382987783,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1101234(INS | 09/07/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1101234(BKL | 09/07/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382987811,
@@ -95557,7 +95642,7 @@
   {
     "CD_HP": 382987845,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1134558(BKL | 07/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1134558(INS | 07/02/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 382987849,
@@ -95962,7 +96047,7 @@
   {
     "CD_HP": 382988947,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1123564(BKL | 28/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1123564(INS | 28/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382988951,
@@ -95987,7 +96072,7 @@
   {
     "CD_HP": 382988983,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1113003(INS | 06/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1113003(BKL | 06/03/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 382988991,
@@ -96767,7 +96852,7 @@
   {
     "CD_HP": 383053703,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1117459(BKL | 22/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1117459(INS | 22/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383053830,
@@ -97022,7 +97107,7 @@
   {
     "CD_HP": 383090547,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2323690(BKL | 30/08/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2323690(INS | 30/08/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 383090550,
@@ -97087,7 +97172,7 @@
   {
     "CD_HP": 383090642,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2503664(INS | 01/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2309612(INS | 02/08/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2308250(DES | 23/07/25 | C58518_S2S_ARA_02455233002409-DAC)"
+    "IND_DT": "63/2503664(BKL | 01/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2309612(INS | 02/08/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2308250(DES | 23/07/25 | C58518_S2S_ARA_02455233002409-DAC)"
   },
   {
     "CD_HP": 383090643,
@@ -97207,7 +97292,7 @@
   {
     "CD_HP": 383090818,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509034(BKL | 16/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2509034(INS | 16/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383090820,
@@ -97292,7 +97377,7 @@
   {
     "CD_HP": 383090951,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493847(INS | 09/11/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2493847(BKL | 09/11/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 383090954,
@@ -97402,7 +97487,7 @@
   {
     "CD_HP": 383119146,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1144880(INS | 21/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1144880(BKL | 21/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383119192,
@@ -97852,7 +97937,7 @@
   {
     "CD_HP": 383211624,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2478210(BKL | 25/09/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2478210(INS | 25/09/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383211626,
@@ -98197,7 +98282,7 @@
   {
     "CD_HP": 383214371,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2437831(BKL | 16/06/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2437831(INS | 16/06/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 383214377,
@@ -98237,7 +98322,7 @@
   {
     "CD_HP": 383214505,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2210713(INS | 20/08/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2210713(BKL | 20/08/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383214515,
@@ -98267,7 +98352,7 @@
   {
     "CD_HP": 383214591,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2282005(INS | 08/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2282005(BKL | 08/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383214593,
@@ -98482,7 +98567,7 @@
   {
     "CD_HP": 383215263,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2490694(INS | 31/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2490694(BKL | 31/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383215299,
@@ -99135,6 +99220,11 @@
     "IND_DT": "63/2199892(INS | 09/07/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 383326198,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509930(BKL | 17/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+  },
+  {
     "CD_HP": 383326230,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2319359(INS | 21/08/25 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
@@ -99322,12 +99412,12 @@
   {
     "CD_HP": 383326730,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2306664(BKL | 15/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2306664(INS | 15/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 383326738,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2426350(BKL | 18/05/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2426350(INS | 18/05/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 383326746,
@@ -99467,7 +99557,7 @@
   {
     "CD_HP": 383327126,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2335370(INS | 04/10/25 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2279551(INS | 30/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2335370(INS | 04/10/25 | C54205_AV_PI-DELTA_CELL-Agente Autorizado), 63/2279551(BKL | 30/04/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 383327138,
@@ -99562,7 +99652,7 @@
   {
     "CD_HP": 383327448,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508658(BKL | 15/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2508658(INS | 15/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 383327460,
@@ -99577,7 +99667,7 @@
   {
     "CD_HP": 383327486,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2402221(BKL | 17/03/26 | C59259_TERE-Lojas Proprias), 63/2234450(INS | 27/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2402221(INS | 17/03/26 | C59259_TERE-Lojas Proprias), 63/2234450(INS | 27/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383327502,
@@ -99627,7 +99717,7 @@
   {
     "CD_HP": 383327598,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2266310(INS | 18/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2266310(BKL | 18/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 383327606,
@@ -100122,7 +100212,7 @@
   {
     "CD_HP": 383370725,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1151746(BKL | 08/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "69/1151746(INS | 08/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383371117,
@@ -100622,7 +100712,7 @@
   {
     "CD_HP": 383441392,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1138375(INS | 02/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1105167(BKL | 20/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1138375(INS | 02/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1105167(INS | 20/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383441889,
@@ -100717,7 +100807,7 @@
   {
     "CD_HP": 383448155,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2231788(INS | 14/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2231788(BKL | 14/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383448157,
@@ -101017,7 +101107,7 @@
   {
     "CD_HP": 383455000,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1098519(BKL | 13/05/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1098519(INS | 13/05/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383455004,
@@ -101037,7 +101127,7 @@
   {
     "CD_HP": 383455054,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1146947(BKL | 28/08/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1146947(INS | 28/08/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383455417,
@@ -101327,7 +101417,7 @@
   {
     "CD_HP": 383483292,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1141821(BKL | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1141821(INS | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383484202,
@@ -102137,7 +102227,7 @@
   {
     "CD_HP": 383583475,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1104667(INS | 09/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1104667(BKL | 09/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383583493,
@@ -102158,6 +102248,11 @@
     "CD_HP": 383583525,
     "NR_CONTRATO": 2,
     "IND_DT": "69/1145002(BKL | 24/07/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado), 69/1110160(INS | 14/01/25 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+  },
+  {
+    "CD_HP": 383583531,
+    "NR_CONTRATO": 1,
+    "IND_DT": "69/1152335(BKL | 17/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383583541,
@@ -102472,7 +102567,7 @@
   {
     "CD_HP": 383641172,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1140680(INS | 09/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 69/1137930(DES | 06/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1140680(BKL | 09/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 69/1137930(DES | 06/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383641176,
@@ -103222,7 +103317,7 @@
   {
     "CD_HP": 383718577,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2367485(BKL | 24/12/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2367485(INS | 24/12/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 383718819,
@@ -103302,7 +103397,7 @@
   {
     "CD_HP": 383732666,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2420971(BKL | 05/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2420971(INS | 05/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 383732706,
@@ -103427,7 +103522,7 @@
   {
     "CD_HP": 383737104,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1103474(INS | 16/08/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1103474(BKL | 16/08/24 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383737106,
@@ -103902,7 +103997,7 @@
   {
     "CD_HP": 383874909,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1117394(BKL | 21/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1117394(INS | 21/05/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383875186,
@@ -103987,7 +104082,7 @@
   {
     "CD_HP": 383976643,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1130706(INS | 16/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1130706(BKL | 16/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 383977562,
@@ -104227,7 +104322,7 @@
   {
     "CD_HP": 384080993,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508232(INS | 14/12/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "IND_DT": "63/2508232(BKL | 14/12/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 384081014,
@@ -104377,7 +104472,7 @@
   {
     "CD_HP": 384094474,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2379840(INS | 26/01/26 | C59259_TERE-Lojas Proprias), 63/2324662(INS | 04/09/25 | C59482_VGX_CONTACT_CENTER_N-Ativo)"
+    "IND_DT": "63/2379840(BKL | 26/01/26 | C59259_TERE-Lojas Proprias), 63/2324662(INS | 04/09/25 | C59482_VGX_CONTACT_CENTER_N-Ativo)"
   },
   {
     "CD_HP": 384094490,
@@ -104412,7 +104507,7 @@
   {
     "CD_HP": 384094620,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2398518(INS | 09/03/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2398518(BKL | 09/03/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 384094634,
@@ -104438,6 +104533,11 @@
     "CD_HP": 384094688,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2441600(INS | 26/06/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+  },
+  {
+    "CD_HP": 384094694,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509638(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384094696,
@@ -104947,7 +105047,7 @@
   {
     "CD_HP": 384096039,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2270104(BKL | 28/03/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2270104(INS | 28/03/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384096047,
@@ -104972,7 +105072,7 @@
   {
     "CD_HP": 384096069,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2203296(INS | 22/07/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2203296(BKL | 22/07/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384096081,
@@ -105597,7 +105697,7 @@
   {
     "CD_HP": 384098808,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2350671(INS | 13/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2350248(DES | 11/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2350671(INS | 13/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2350248(BKL | 11/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384098828,
@@ -105822,7 +105922,7 @@
   {
     "CD_HP": 384099428,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2464863(BKL | 21/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2464863(INS | 21/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384099440,
@@ -105932,7 +106032,7 @@
   {
     "CD_HP": 384099696,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2431663(BKL | 30/05/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2431663(INS | 30/05/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 384099706,
@@ -106122,7 +106222,7 @@
   {
     "CD_HP": 384100212,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493693(BKL | 09/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2493693(INS | 09/11/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384100216,
@@ -106242,7 +106342,7 @@
   {
     "CD_HP": 384135146,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2507430(BKL | 11/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2507430(INS | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384135757,
@@ -106327,7 +106427,7 @@
   {
     "CD_HP": 384152919,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509190(BKL | 16/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2509190(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 384152937,
@@ -106552,7 +106652,7 @@
   {
     "CD_HP": 384153559,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2345139(BKL | 29/10/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2345139(INS | 29/10/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384153561,
@@ -106982,7 +107082,7 @@
   {
     "CD_HP": 384154773,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2503508(INS | 01/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2503508(BKL | 01/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 384154775,
@@ -107127,7 +107227,7 @@
   {
     "CD_HP": 384155245,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2451699(INS | 22/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2451699(BKL | 22/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384155267,
@@ -107357,7 +107457,7 @@
   {
     "CD_HP": 384156193,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2262810(INS | 06/03/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2262810(BKL | 06/03/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384156195,
@@ -107447,7 +107547,7 @@
   {
     "CD_HP": 384156491,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2472220(INS | 10/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2472220(BKL | 10/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384156547,
@@ -107477,7 +107577,7 @@
   {
     "CD_HP": 384156575,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2214263(BKL | 03/09/24 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2214263(INS | 03/09/24 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 384156591,
@@ -107862,12 +107962,12 @@
   {
     "CD_HP": 384157541,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2334625(BKL | 01/10/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2334625(INS | 01/10/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384157563,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2388156(BKL | 11/02/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2388156(INS | 11/02/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384157565,
@@ -108102,7 +108202,7 @@
   {
     "CD_HP": 384158260,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2233292(INS | 22/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2233292(BKL | 22/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384158486,
@@ -108487,7 +108587,7 @@
   {
     "CD_HP": 384159501,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2439419(BKL | 20/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2439419(INS | 20/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384159541,
@@ -108522,7 +108622,7 @@
   {
     "CD_HP": 384159679,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2287791(BKL | 27/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2287791(INS | 27/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384159687,
@@ -108542,7 +108642,7 @@
   {
     "CD_HP": 384159809,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2427585(BKL | 20/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2427585(INS | 20/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384159829,
@@ -108737,7 +108837,7 @@
   {
     "CD_HP": 384160387,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2271020(INS | 01/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2271020(BKL | 01/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384160403,
@@ -108842,7 +108942,7 @@
   {
     "CD_HP": 384160919,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2428034(INS | 21/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2428034(BKL | 21/05/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384160957,
@@ -108912,7 +109012,7 @@
   {
     "CD_HP": 384161145,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2252327(INS | 31/01/25 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2252327(BKL | 31/01/25 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 384161147,
@@ -108932,7 +109032,7 @@
   {
     "CD_HP": 384161223,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504130(BKL | 02/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2504130(INS | 02/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384161227,
@@ -109392,12 +109492,12 @@
   {
     "CD_HP": 384179610,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2387214(INS | 10/02/26 | C59260_SHTE-Lojas Proprias), 63/2279969(INS | 03/05/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+    "IND_DT": "63/2387214(BKL | 10/02/26 | C59260_SHTE-Lojas Proprias), 63/2279969(INS | 03/05/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
   },
   {
     "CD_HP": 384179622,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2395888(BKL | 02/03/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2395888(INS | 02/03/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384179626,
@@ -109532,7 +109632,7 @@
   {
     "CD_HP": 384179854,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2470685(INS | 04/09/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2470685(BKL | 04/09/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384179868,
@@ -109582,7 +109682,7 @@
   {
     "CD_HP": 384179922,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2393141(INS | 25/02/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2393141(BKL | 25/02/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384179924,
@@ -109877,7 +109977,7 @@
   {
     "CD_HP": 384180314,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2291365(BKL | 05/06/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2291365(INS | 05/06/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384180318,
@@ -109977,7 +110077,7 @@
   {
     "CD_HP": 384180522,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2450170(INS | 17/07/26 | C59260_SHTE-Lojas Proprias), 63/2354626(DES | 21/11/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+    "IND_DT": "63/2450170(BKL | 17/07/26 | C59260_SHTE-Lojas Proprias), 63/2354626(DES | 21/11/25 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
   },
   {
     "CD_HP": 384180532,
@@ -110027,7 +110127,7 @@
   {
     "CD_HP": 384180582,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2471177(INS | 08/09/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "IND_DT": "63/2471177(BKL | 08/09/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 384180612,
@@ -110067,7 +110167,7 @@
   {
     "CD_HP": 384180706,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509310(BKL | 16/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2509310(INS | 17/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 384180714,
@@ -110087,7 +110187,7 @@
   {
     "CD_HP": 384180730,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2470596(INS | 04/09/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2470596(BKL | 04/09/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384180734,
@@ -110102,7 +110202,7 @@
   {
     "CD_HP": 384180746,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2251711(INS | 29/01/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2251711(BKL | 29/01/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384180772,
@@ -110225,6 +110325,11 @@
     "IND_DT": "63/2376905(BKL | 19/01/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
+    "CD_HP": 384180944,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509972(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
+  },
+  {
     "CD_HP": 384180998,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2366888(INS | 23/12/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
@@ -110317,7 +110422,7 @@
   {
     "CD_HP": 384181090,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505535(BKL | 07/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2505535(INS | 07/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384181092,
@@ -110367,7 +110472,7 @@
   {
     "CD_HP": 384181150,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2375046(INS | 15/01/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2375046(BKL | 15/01/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384181200,
@@ -110792,12 +110897,12 @@
   {
     "CD_HP": 384182324,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2459797(INS | 10/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2459797(BKL | 10/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384182326,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505225(INS | 05/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2505225(BKL | 05/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384182336,
@@ -110972,7 +111077,7 @@
   {
     "CD_HP": 384182704,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2490430(INS | 30/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2490430(BKL | 30/10/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384182706,
@@ -111287,7 +111392,7 @@
   {
     "CD_HP": 384183490,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2404909(INS | 22/03/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2404909(BKL | 22/03/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384183492,
@@ -111357,7 +111462,7 @@
   {
     "CD_HP": 384183532,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2235023(BKL | 28/11/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2235023(INS | 28/11/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384183534,
@@ -111377,7 +111482,7 @@
   {
     "CD_HP": 384183542,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2397465(BKL | 05/03/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2397465(INS | 05/03/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384183550,
@@ -111477,7 +111582,7 @@
   {
     "CD_HP": 384183734,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2481814(BKL | 05/10/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2481814(INS | 05/10/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384183738,
@@ -111552,7 +111657,7 @@
   {
     "CD_HP": 384183838,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2462364(INS | 14/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2462364(BKL | 14/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384183840,
@@ -111747,7 +111852,7 @@
   {
     "CD_HP": 384184228,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2481407(INS | 02/10/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2481407(BKL | 02/10/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384184230,
@@ -112112,7 +112217,7 @@
   {
     "CD_HP": 384185004,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2262845(INS | 06/03/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2262845(BKL | 06/03/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384185012,
@@ -112197,7 +112302,7 @@
   {
     "CD_HP": 384185126,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2479585(INS | 28/09/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2479585(BKL | 28/09/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384185130,
@@ -112717,7 +112822,7 @@
   {
     "CD_HP": 384186418,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2331294(BKL | 23/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2331081(BKL | 22/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2331294(INS | 23/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2331081(BKL | 22/09/25 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384186422,
@@ -113402,7 +113507,7 @@
   {
     "CD_HP": 384243076,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2428000(BKL | 21/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2428000(INS | 21/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384243077,
@@ -113505,6 +113610,11 @@
     "IND_DT": "63/2468443(INS | 31/08/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
+    "CD_HP": 384243206,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509689(BKL | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 384243209,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2462739(INS | 19/08/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
@@ -113572,7 +113682,7 @@
   {
     "CD_HP": 384249198,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2290750(DES | 04/06/25 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
+    "IND_DT": "63/2290750(BKL | 04/06/25 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
   },
   {
     "CD_HP": 384249357,
@@ -113697,7 +113807,7 @@
   {
     "CD_HP": 384264735,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2376379(INS | 19/01/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2376379(BKL | 19/01/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 384265288,
@@ -113977,7 +114087,7 @@
   {
     "CD_HP": 384322103,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1114840(BKL | 10/04/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1114840(INS | 10/04/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 384322108,
@@ -114212,7 +114322,7 @@
   {
     "CD_HP": 384354157,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1152246(INS | 16/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto), 69/1133284(BKL | 22/01/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
+    "IND_DT": "69/1152246(INS | 16/12/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto), 69/1133284(INS | 22/01/26 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384354718,
@@ -114292,7 +114402,7 @@
   {
     "CD_HP": 384369019,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2469008(INS | 31/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2469008(BKL | 31/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384369141,
@@ -114607,7 +114717,7 @@
   {
     "CD_HP": 384390552,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2243042(INS | 02/01/25 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2243042(BKL | 02/01/25 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384390673,
@@ -115362,7 +115472,7 @@
   {
     "CD_HP": 384701114,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1138634(BKL | 08/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1138634(INS | 08/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 384701537,
@@ -115907,7 +116017,7 @@
   {
     "CD_HP": 384770349,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2462097(INS | 14/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2462097(BKL | 14/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384770351,
@@ -116072,7 +116182,7 @@
   {
     "CD_HP": 384864161,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2220328(INS | 30/09/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2220328(BKL | 30/09/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 384912008,
@@ -116187,7 +116297,7 @@
   {
     "CD_HP": 384993399,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2458154(INS | 05/08/26 | C59260_SHTE-Lojas Proprias), 63/2284237(INS | 27/05/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2458154(BKL | 05/08/26 | C59260_SHTE-Lojas Proprias), 63/2284237(INS | 27/05/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384993443,
@@ -116267,7 +116377,7 @@
   {
     "CD_HP": 384994386,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2305234(BKL | 10/07/25 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2305234(INS | 10/07/25 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 384994473,
@@ -116487,7 +116597,7 @@
   {
     "CD_HP": 385063246,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493359(INS | 07/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2493359(BKL | 07/11/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 385063330,
@@ -116967,7 +117077,7 @@
   {
     "CD_HP": 385289101,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2470669(BKL | 04/09/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2470669(INS | 04/09/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 385289119,
@@ -117002,7 +117112,7 @@
   {
     "CD_HP": 385289639,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2215480(BKL | 10/09/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2215480(INS | 10/09/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 385289682,
@@ -117197,7 +117307,7 @@
   {
     "CD_HP": 385356935,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2266271(BKL | 18/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2266271(INS | 18/03/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 385363405,
@@ -117282,7 +117392,7 @@
   {
     "CD_HP": 385363449,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228914(BKL | 04/11/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2228914(INS | 04/11/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 385363461,
@@ -117587,7 +117697,7 @@
   {
     "CD_HP": 385601654,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508860(BKL | 15/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2508860(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 385671120,
@@ -117747,7 +117857,7 @@
   {
     "CD_HP": 385787071,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2406626(INS | 26/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2285527(BKL | 20/05/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2406626(BKL | 26/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2285527(BKL | 20/05/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 385787501,
@@ -117947,7 +118057,7 @@
   {
     "CD_HP": 385835434,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2458570(BKL | 06/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2458570(INS | 06/08/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 385835435,
@@ -118092,7 +118202,7 @@
   {
     "CD_HP": 385835538,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2226148(INS | 23/10/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2226148(BKL | 23/10/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 385835539,
@@ -118517,7 +118627,7 @@
   {
     "CD_HP": 385941877,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1144308(INS | 09/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1144308(BKL | 09/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 385943309,
@@ -118842,7 +118952,7 @@
   {
     "CD_HP": 386098471,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2235597(INS | 30/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2235597(BKL | 30/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386098473,
@@ -119267,7 +119377,7 @@
   {
     "CD_HP": 386190649,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509301(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509301(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386190657,
@@ -119312,7 +119422,7 @@
   {
     "CD_HP": 386197294,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1146874(BKL | 27/08/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1146874(INS | 27/08/26 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386202536,
@@ -119452,7 +119562,7 @@
   {
     "CD_HP": 386237340,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2182736(BKL | 03/05/24 | RNE - REGIONAL RNE-Lojas Proprias)"
+    "IND_DT": "63/2182736(INS | 03/05/24 | RNE - REGIONAL RNE-Lojas Proprias)"
   },
   {
     "CD_HP": 386237677,
@@ -119652,7 +119762,7 @@
   {
     "CD_HP": 386243588,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2447330(INS | 10/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2447330(BKL | 10/07/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386243625,
@@ -119832,7 +119942,7 @@
   {
     "CD_HP": 386257318,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1110837(INS | 28/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1098110(INS | 07/05/24 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
+    "IND_DT": "69/1110837(BKL | 28/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1098110(INS | 07/05/24 | C56733_AV_CE-SOLUTEC_TEL-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386257327,
@@ -119957,7 +120067,7 @@
   {
     "CD_HP": 386257458,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2233322(INS | 22/11/24 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2233322(BKL | 22/11/24 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 386257464,
@@ -119987,7 +120097,7 @@
   {
     "CD_HP": 386257492,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2232318(INS | 18/11/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2232318(BKL | 18/11/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386257493,
@@ -120992,7 +121102,7 @@
   {
     "CD_HP": 386300645,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2189650(BKL | 28/05/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2189650(INS | 28/05/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386300679,
@@ -122312,7 +122422,7 @@
   {
     "CD_HP": 386361619,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2430896(BKL | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2430896(INS | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386362152,
@@ -122502,7 +122612,7 @@
   {
     "CD_HP": 386373424,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2503940(BKL | 02/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2197440(DES | 12/07/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2503940(INS | 02/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2197440(DES | 12/07/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386373488,
@@ -123097,7 +123207,7 @@
   {
     "CD_HP": 386400889,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2200793(BKL | 11/07/24 | C54155_AV_PI-M_S_NOGUEIR-Porta Porta Indireto)"
+    "IND_DT": "63/2200793(INS | 11/07/24 | C54155_AV_PI-M_S_NOGUEIR-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386400924,
@@ -123177,7 +123287,7 @@
   {
     "CD_HP": 386404260,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1101536(INS | 12/07/24 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1101536(BKL | 12/07/24 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386404322,
@@ -123487,7 +123597,7 @@
   {
     "CD_HP": 386418410,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2469946(BKL | 03/09/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2202923(BKL | 19/07/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
+    "IND_DT": "63/2469946(INS | 03/09/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2202923(BKL | 19/07/24 | C58302_AV_PI-G_MOBILE_CO-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386418559,
@@ -124292,7 +124402,7 @@
   {
     "CD_HP": 386441425,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2469660(INS | 03/09/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos), 63/2264864(INS | 13/03/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2469660(INS | 03/09/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos), 63/2264864(BKL | 13/03/25 | C57326_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 386441427,
@@ -124492,7 +124602,7 @@
   {
     "CD_HP": 386443193,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2211132(DES | 21/08/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2211132(BKL | 21/08/24 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386443329,
@@ -124522,7 +124632,7 @@
   {
     "CD_HP": 386444070,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2206570(INS | 02/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2206570(BKL | 02/08/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386444218,
@@ -124917,7 +125027,7 @@
   {
     "CD_HP": 386465780,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1152270(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 69/1103288(INS | 15/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1152270(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 69/1103288(INS | 15/08/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386466505,
@@ -124967,7 +125077,7 @@
   {
     "CD_HP": 386469280,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2432775(INS | 05/06/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2283567(INS | 15/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2209839(BKL | 15/08/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2432775(INS | 05/06/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2283567(INS | 15/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2209839(INS | 15/08/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 386469709,
@@ -125102,7 +125212,7 @@
   {
     "CD_HP": 386470812,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2503559(INS | 01/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2503559(BKL | 01/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386470815,
@@ -125472,7 +125582,7 @@
   {
     "CD_HP": 386482786,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2283001(BKL | 12/05/25 | C59259_TERE-Lojas Proprias), 63/2211604(INS | 23/08/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2283001(BKL | 12/05/25 | C59259_TERE-Lojas Proprias), 63/2211604(BKL | 23/08/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 386483140,
@@ -127040,6 +127150,11 @@
     "IND_DT": "63/2328994(DES | 23/09/25 | C58284_AV_RN-AEC_CENTRO-Receptivo)"
   },
   {
+    "CD_HP": 386529978,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509670(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 386529979,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2450862(INS | 21/07/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
@@ -127482,7 +127597,7 @@
   {
     "CD_HP": 386549561,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1105540(INS | 27/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1105540(BKL | 27/09/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386549621,
@@ -127557,7 +127672,7 @@
   {
     "CD_HP": 386553335,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1105728(BKL | 30/09/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "69/1105728(INS | 30/09/24 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 386553945,
@@ -127607,7 +127722,7 @@
   {
     "CD_HP": 386558230,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2220921(INS | 02/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2220921(BKL | 02/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 386558957,
@@ -128572,7 +128687,7 @@
   {
     "CD_HP": 386586163,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2303789(INS | 08/07/25 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado), 63/2224641(INS | 17/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2303789(INS | 08/07/25 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado), 63/2224641(BKL | 17/10/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 386586223,
@@ -129097,7 +129212,7 @@
   {
     "CD_HP": 386616066,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2229147(INS | 05/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2229147(BKL | 05/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386616972,
@@ -129122,7 +129237,7 @@
   {
     "CD_HP": 386618413,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2228884(INS | 04/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2228884(BKL | 04/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386618436,
@@ -129182,7 +129297,7 @@
   {
     "CD_HP": 386620480,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2308578(INS | 25/07/25 | C58645_DALINE_PEREIRA_SANTOS-Porta Porta Indireto), 63/2229210(INS | 05/11/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2308578(INS | 25/07/25 | C58645_DALINE_PEREIRA_SANTOS-Porta Porta Indireto), 63/2229210(BKL | 05/11/24 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 386620482,
@@ -129257,7 +129372,7 @@
   {
     "CD_HP": 386625730,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1147919(BKL | 19/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1107534(INS | 08/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1147919(INS | 19/09/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado), 69/1107534(INS | 08/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386625776,
@@ -129277,7 +129392,7 @@
   {
     "CD_HP": 386626554,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2230080(INS | 08/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
+    "IND_DT": "63/2230080(BKL | 08/11/24 | C57534_AV_PI- G_ MOBILE_C-Agente Autorizado)"
   },
   {
     "CD_HP": 386627136,
@@ -129347,7 +129462,7 @@
   {
     "CD_HP": 386630411,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1107615(INS | 11/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1107615(BKL | 11/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386630809,
@@ -129412,7 +129527,7 @@
   {
     "CD_HP": 386634019,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2231214(INS | 13/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2231214(BKL | 13/11/24 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386634235,
@@ -129862,7 +129977,7 @@
   {
     "CD_HP": 386666504,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1108557(BKL | 29/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1108557(INS | 29/11/24 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386666526,
@@ -129952,7 +130067,7 @@
   {
     "CD_HP": 386674900,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2430497(INS | 27/05/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2430497(BKL | 27/05/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 386675246,
@@ -130147,7 +130262,7 @@
   {
     "CD_HP": 386688758,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2236542(BKL | 04/12/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
+    "IND_DT": "63/2236542(INS | 04/12/24 | C58715_LIVE_ONE_TRADE_MARKE-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386689117,
@@ -130302,7 +130417,7 @@
   {
     "CD_HP": 386691566,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2277290(BKL | 23/04/25 | C57227_08331318000167-Receptivo)"
+    "IND_DT": "63/2277290(INS | 23/04/25 | C57227_08331318000167-Receptivo)"
   },
   {
     "CD_HP": 386691568,
@@ -131042,7 +131157,7 @@
   {
     "CD_HP": 386727805,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2243638(INS | 03/01/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
+    "IND_DT": "63/2243638(BKL | 03/01/25 | C57325_AV_PI-G_MOBILE_CO-Agente Autorizado)"
   },
   {
     "CD_HP": 386727959,
@@ -131730,6 +131845,11 @@
     "IND_DT": "63/2444870(INS | 06/07/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
+    "CD_HP": 386743749,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509883(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
     "CD_HP": 386744692,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2245754(INS | 11/01/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
@@ -132142,7 +132262,7 @@
   {
     "CD_HP": 386764255,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1110624(BKL | 22/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1110624(INS | 22/01/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386764426,
@@ -132547,7 +132667,7 @@
   {
     "CD_HP": 386787710,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1132040(BKL | 06/01/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 69/1131532(DES | 02/01/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "69/1132040(INS | 06/01/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 69/1131532(DES | 02/01/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 386787713,
@@ -133057,7 +133177,7 @@
   {
     "CD_HP": 386814814,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1112023(BKL | 18/02/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1112023(INS | 18/02/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386814899,
@@ -134462,7 +134582,7 @@
   {
     "CD_HP": 386886433,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1114182(INS | 27/03/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1114182(BKL | 27/03/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386886830,
@@ -134852,7 +134972,7 @@
   {
     "CD_HP": 386896323,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2271348(INS | 02/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2271348(BKL | 02/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386896377,
@@ -134982,7 +135102,7 @@
   {
     "CD_HP": 386903629,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2453659(INS | 25/07/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2453659(BKL | 25/07/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 386903633,
@@ -135297,7 +135417,7 @@
   {
     "CD_HP": 386914724,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2322317(BKL | 27/08/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2319707(DES | 25/08/25 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2322317(INS | 27/08/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2319707(DES | 25/08/25 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 386914729,
@@ -135812,7 +135932,7 @@
   {
     "CD_HP": 386938815,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2280622(INS | 05/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2277796(DES | 29/04/25 | C57371_22116625000156-Ativo)"
+    "IND_DT": "63/2280622(BKL | 05/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2277796(DES | 29/04/25 | C57371_22116625000156-Ativo)"
   },
   {
     "CD_HP": 386939247,
@@ -135907,7 +136027,7 @@
   {
     "CD_HP": 386944144,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2278776(INS | 28/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2278776(BKL | 28/04/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386944635,
@@ -135932,7 +136052,7 @@
   {
     "CD_HP": 386945001,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1116010(INS | 29/04/25 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1116010(BKL | 29/04/25 | C51963_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 386945160,
@@ -136412,7 +136532,7 @@
   {
     "CD_HP": 386968546,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2284830(BKL | 17/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2283176(DES | 16/05/25 | C44842_V_SP-TEREZINHA_DE-Ativo)"
+    "IND_DT": "63/2284830(INS | 17/05/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2283176(DES | 16/05/25 | C44842_V_SP-TEREZINHA_DE-Ativo)"
   },
   {
     "CD_HP": 386968574,
@@ -136482,7 +136602,7 @@
   {
     "CD_HP": 386973273,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2283753(BKL | 14/05/25 | C58524_S2S_SOC_08174089003997-DAC)"
+    "IND_DT": "63/2283753(INS | 14/05/25 | C58524_S2S_SOC_08174089003997-DAC)"
   },
   {
     "CD_HP": 386973329,
@@ -136887,7 +137007,7 @@
   {
     "CD_HP": 386993298,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2286400(INS | 22/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2286400(BKL | 22/05/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 386993335,
@@ -137472,7 +137592,7 @@
   {
     "CD_HP": 387017445,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1118374(INS | 03/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1118374(BKL | 03/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387017795,
@@ -137917,7 +138037,7 @@
   {
     "CD_HP": 387038282,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2294968(BKL | 16/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2294968(INS | 16/06/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387038284,
@@ -138492,7 +138612,7 @@
   {
     "CD_HP": 387051999,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1119133(INS | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1119133(BKL | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387052041,
@@ -138537,7 +138657,7 @@
   {
     "CD_HP": 387054236,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1119192(BKL | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1119192(INS | 20/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387054341,
@@ -138612,7 +138732,7 @@
   {
     "CD_HP": 387056675,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2297452(INS | 23/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2297452(BKL | 23/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387057762,
@@ -138623,6 +138743,11 @@
     "CD_HP": 387058005,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2503516(INS | 02/12/26 | C53909_AV_CE-ALIANCA_SUL-Canais Exclusivo Empresas)"
+  },
+  {
+    "CD_HP": 387058681,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509891(BKL | 17/12/26 | C60386_HITSS_DO_BRASIL_SERV-Canais Eletronicos)"
   },
   {
     "CD_HP": 387058732,
@@ -138652,7 +138777,7 @@
   {
     "CD_HP": 387059951,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1119303(BKL | 23/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1119303(INS | 23/06/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387060110,
@@ -138767,7 +138892,7 @@
   {
     "CD_HP": 387066198,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2299609(INS | 26/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2299609(BKL | 26/06/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387066240,
@@ -140187,7 +140312,7 @@
   {
     "CD_HP": 387271591,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2509395(BKL | 16/12/26 | C59260_SHTE-Lojas Proprias), 63/2314470(INS | 12/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2509395(INS | 17/12/26 | C59260_SHTE-Lojas Proprias), 63/2314470(INS | 12/08/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387271868,
@@ -140672,7 +140797,7 @@
   {
     "CD_HP": 387336292,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2390878(INS | 20/02/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2390878(BKL | 20/02/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387336352,
@@ -140712,7 +140837,7 @@
   {
     "CD_HP": 387341430,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2425450(BKL | 15/05/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "IND_DT": "63/2425450(INS | 15/05/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 387341540,
@@ -141732,7 +141857,7 @@
   {
     "CD_HP": 387398554,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1124137(INS | 06/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1124137(BKL | 06/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387398652,
@@ -142102,7 +142227,7 @@
   {
     "CD_HP": 387420741,
     "NR_CONTRATO": 2,
-    "IND_DT": "69/1133691(BKL | 28/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 69/1124692(DES | 20/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1133691(INS | 28/01/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 69/1124692(DES | 20/09/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387421299,
@@ -142912,7 +143037,7 @@
   {
     "CD_HP": 387452479,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2440859(BKL | 24/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2440859(INS | 24/06/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387452666,
@@ -143587,7 +143712,7 @@
   {
     "CD_HP": 387495665,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506558(INS | 09/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2506558(BKL | 09/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 387495668,
@@ -143772,7 +143897,7 @@
   {
     "CD_HP": 387495817,
     "NR_CONTRATO": 3,
-    "IND_DT": "63/2484210(INS | 13/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2482861(DES | 12/10/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos), 63/2345490(INS | 01/11/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2484210(BKL | 13/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2482861(DES | 12/10/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos), 63/2345490(INS | 01/11/25 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387495826,
@@ -145012,7 +145137,7 @@
   {
     "CD_HP": 387590977,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2350035(INS | 11/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2347760(DES | 10/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2350035(BKL | 11/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2347760(DES | 10/11/25 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387591102,
@@ -145952,7 +146077,7 @@
   {
     "CD_HP": 387652809,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1129406(BKL | 27/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1129406(INS | 27/11/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387653482,
@@ -148072,7 +148197,7 @@
   {
     "CD_HP": 387739556,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1131737(BKL | 30/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1131737(INS | 30/12/25 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387739634,
@@ -148117,7 +148242,7 @@
   {
     "CD_HP": 387740082,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2369020(BKL | 30/12/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2369020(INS | 30/12/25 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 387740135,
@@ -149346,8 +149471,8 @@
   },
   {
     "CD_HP": 387796536,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2407665(INS | 30/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509840(BKL | 17/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos), 63/2407665(INS | 30/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387796663,
@@ -150437,7 +150562,7 @@
   {
     "CD_HP": 387848587,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2387400(BKL | 10/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2387400(INS | 10/02/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 387848599,
@@ -151096,13 +151221,13 @@
   },
   {
     "CD_HP": 387880018,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2392641(INS | 25/02/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509603(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2392641(INS | 25/02/26 | C51766_V_SP-LIVE_ONE_NAC-Varejo)"
   },
   {
     "CD_HP": 387880038,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2392420(BKL | 24/02/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2392420(INS | 24/02/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 387880802,
@@ -151467,7 +151592,7 @@
   {
     "CD_HP": 387895356,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2398135(INS | 07/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2398135(BKL | 07/03/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387895996,
@@ -151792,7 +151917,7 @@
   {
     "CD_HP": 387910044,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2397694(INS | 06/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2397694(BKL | 06/03/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 387910174,
@@ -152077,7 +152202,7 @@
   {
     "CD_HP": 387924047,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2402353(INS | 17/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2402353(BKL | 17/03/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387924049,
@@ -152717,7 +152842,7 @@
   {
     "CD_HP": 387943921,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2464723(BKL | 21/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2464723(INS | 21/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387943926,
@@ -153662,7 +153787,7 @@
   {
     "CD_HP": 387985995,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2447780(INS | 11/07/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2410844(DES | 13/04/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2447780(BKL | 11/07/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado), 63/2410844(DES | 13/04/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 387986138,
@@ -153907,7 +154032,7 @@
   {
     "CD_HP": 388004436,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2413967(INS | 16/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2413762(DES | 15/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2413967(BKL | 16/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto), 63/2413762(DES | 15/04/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388004454,
@@ -153962,7 +154087,7 @@
   {
     "CD_HP": 388007468,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2413479(INS | 15/04/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2413479(BKL | 15/04/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388007500,
@@ -154182,7 +154307,7 @@
   {
     "CD_HP": 388018709,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2415307(INS | 20/04/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2415307(BKL | 20/04/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 388018749,
@@ -154227,7 +154352,7 @@
   {
     "CD_HP": 388018903,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2482500(BKL | 07/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2431060(INS | 29/05/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2482500(INS | 07/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2431060(INS | 29/05/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388018907,
@@ -154567,7 +154692,7 @@
   {
     "CD_HP": 388032042,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2417857(INS | 25/04/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2417857(BKL | 25/04/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388032050,
@@ -154752,7 +154877,7 @@
   {
     "CD_HP": 388037793,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2418900(INS | 28/04/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2418900(BKL | 28/04/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 388037865,
@@ -154772,7 +154897,7 @@
   {
     "CD_HP": 388038023,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1139886(INS | 28/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1139886(BKL | 28/04/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388038303,
@@ -154932,7 +155057,7 @@
   {
     "CD_HP": 388045723,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1140256(BKL | 05/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1140256(INS | 05/05/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388045766,
@@ -155522,7 +155647,7 @@
   {
     "CD_HP": 388070452,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509140(BKL | 16/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2509140(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 388070475,
@@ -155622,7 +155747,7 @@
   {
     "CD_HP": 388070578,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2423911(BKL | 12/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2423911(INS | 12/05/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388070579,
@@ -155667,7 +155792,7 @@
   {
     "CD_HP": 388072646,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2424101(BKL | 12/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2424101(INS | 12/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388072681,
@@ -156552,7 +156677,7 @@
   {
     "CD_HP": 388116407,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2430578(INS | 27/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2430578(BKL | 27/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388116561,
@@ -156582,7 +156707,7 @@
   {
     "CD_HP": 388117638,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2430810(INS | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2430810(BKL | 28/05/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388117981,
@@ -157127,7 +157252,7 @@
   {
     "CD_HP": 388152142,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2434735(INS | 09/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2434735(BKL | 09/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388152340,
@@ -157712,7 +157837,7 @@
   {
     "CD_HP": 388209622,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2438820(BKL | 19/06/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2438820(INS | 19/06/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 388209637,
@@ -157987,7 +158112,7 @@
   {
     "CD_HP": 388222180,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2440948(BKL | 24/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2440948(INS | 24/06/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388222227,
@@ -158137,7 +158262,7 @@
   {
     "CD_HP": 388226594,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2441669(INS | 26/06/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2441669(BKL | 26/06/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 388226673,
@@ -158212,7 +158337,7 @@
   {
     "CD_HP": 388228708,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1143620(INS | 27/06/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1143620(BKL | 27/06/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388228907,
@@ -158407,7 +158532,7 @@
   {
     "CD_HP": 388234617,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1143760(INS | 01/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1143760(BKL | 01/07/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388234738,
@@ -159177,7 +159302,7 @@
   {
     "CD_HP": 388280991,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2450722(BKL | 20/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2450722(INS | 20/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388281409,
@@ -159442,7 +159567,7 @@
   {
     "CD_HP": 388290675,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2452784(INS | 24/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2452784(BKL | 24/07/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388291510,
@@ -159462,7 +159587,7 @@
   {
     "CD_HP": 388292186,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2452792(DES | 24/07/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2452792(BKL | 24/07/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 388292210,
@@ -160152,7 +160277,7 @@
   {
     "CD_HP": 388322135,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2458650(BKL | 06/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2458650(INS | 06/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388322216,
@@ -160405,6 +160530,11 @@
     "IND_DT": "63/2471401(INS | 09/09/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
+    "CD_HP": 388331762,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509611(BKL | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+  },
+  {
     "CD_HP": 388331776,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2472459(INS | 11/09/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
@@ -160432,7 +160562,7 @@
   {
     "CD_HP": 388340972,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2460175(BKL | 11/08/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2460175(INS | 11/08/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 388341093,
@@ -160647,7 +160777,7 @@
   {
     "CD_HP": 388349859,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2477795(BKL | 24/09/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2477795(INS | 24/09/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388349865,
@@ -160687,7 +160817,7 @@
   {
     "CD_HP": 388349889,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504962(BKL | 04/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2504962(INS | 04/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388349890,
@@ -160717,7 +160847,7 @@
   {
     "CD_HP": 388349923,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2466041(INS | 25/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2466041(BKL | 25/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388349924,
@@ -160842,7 +160972,7 @@
   {
     "CD_HP": 388350096,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2495343(INS | 12/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2495343(BKL | 12/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388350098,
@@ -160997,7 +161127,7 @@
   {
     "CD_HP": 388351801,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2462062(INS | 14/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2462062(BKL | 14/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388351867,
@@ -161012,7 +161142,7 @@
   {
     "CD_HP": 388352302,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1147510(INS | 11/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "69/1147510(BKL | 11/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388352822,
@@ -161457,7 +161587,7 @@
   {
     "CD_HP": 388369158,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2465681(INS | 24/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2465681(BKL | 24/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388369309,
@@ -161707,7 +161837,7 @@
   {
     "CD_HP": 388378035,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2481741(BKL | 05/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2481741(INS | 05/10/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388378040,
@@ -161742,7 +161872,7 @@
   {
     "CD_HP": 388378081,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508054(INS | 14/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2508054(BKL | 14/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388378094,
@@ -161887,7 +162017,7 @@
   {
     "CD_HP": 388381172,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2468168(INS | 29/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2468168(BKL | 29/08/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388381281,
@@ -161927,7 +162057,7 @@
   {
     "CD_HP": 388382518,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2468508(BKL | 31/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2468508(INS | 31/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388382624,
@@ -161937,7 +162067,7 @@
   {
     "CD_HP": 388382628,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2468605(INS | 31/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2468605(BKL | 31/08/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388382701,
@@ -162442,7 +162572,7 @@
   {
     "CD_HP": 388408334,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2472718(INS | 11/09/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2472718(BKL | 11/09/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 388408429,
@@ -162797,7 +162927,7 @@
   {
     "CD_HP": 388423065,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2475539(INS | 18/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2475539(BKL | 18/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388423078,
@@ -162812,7 +162942,7 @@
   {
     "CD_HP": 388423404,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2475695(BKL | 18/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2475695(INS | 18/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388423573,
@@ -162977,7 +163107,7 @@
   {
     "CD_HP": 388432399,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2477230(BKL | 23/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2477230(INS | 23/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388432540,
@@ -163077,7 +163207,7 @@
   {
     "CD_HP": 388436624,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508798(BKL | 15/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2508798(INS | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388436632,
@@ -163147,7 +163277,7 @@
   {
     "CD_HP": 388436839,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2507414(BKL | 11/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2507414(INS | 11/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388436848,
@@ -163320,6 +163450,11 @@
     "IND_DT": "63/2497591(INS | 18/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
+    "CD_HP": 388437170,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509808(BKL | 17/12/26 | C46980_INTERNET_CSU_01896779000138-Canais Eletronicos)"
+  },
+  {
     "CD_HP": 388437191,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2482225(INS | 07/10/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
@@ -163377,7 +163512,7 @@
   {
     "CD_HP": 388437534,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508992(INS | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2508992(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388437570,
@@ -163447,7 +163582,7 @@
   {
     "CD_HP": 388437810,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509000(INS | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509000(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388437852,
@@ -163507,7 +163642,7 @@
   {
     "CD_HP": 388438048,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2480290(BKL | 30/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+    "IND_DT": "63/2480290(INS | 30/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388438052,
@@ -163548,6 +163683,11 @@
     "CD_HP": 388438142,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2479208(INS | 29/09/26 | C01128_M_PI-LUMARVIA21-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 388438156,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509581(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388438519,
@@ -163857,7 +163997,7 @@
   {
     "CD_HP": 388448314,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2480184(BKL | 30/09/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "63/2480184(INS | 30/09/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
     "CD_HP": 388448784,
@@ -164337,7 +164477,7 @@
   {
     "CD_HP": 388469767,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508208(BKL | 14/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2508208(INS | 14/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388469774,
@@ -164915,6 +165055,11 @@
     "IND_DT": "63/2488045(INS | 23/10/26 | C54205_AV_PI-DELTA_CELL-Agente Autorizado)"
   },
   {
+    "CD_HP": 388493214,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509964(BKL | 17/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+  },
+  {
     "CD_HP": 388493216,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2498040(DES | 26/11/26 | C58524_S2S_SOC_08174089003997-DAC)"
@@ -164942,7 +165087,7 @@
   {
     "CD_HP": 388494260,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2487863(BKL | 22/10/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2487863(INS | 22/10/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 388495000,
@@ -165452,7 +165597,7 @@
   {
     "CD_HP": 388525058,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2493340(INS | 07/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2492735(DES | 06/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2493340(INS | 07/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2492735(BKL | 06/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388525530,
@@ -165507,7 +165652,7 @@
   {
     "CD_HP": 388527163,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2493278(INS | 07/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2493278(BKL | 07/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388527301,
@@ -165712,7 +165857,7 @@
   {
     "CD_HP": 388535031,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2494878(BKL | 11/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2494878(INS | 11/11/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388535324,
@@ -165792,7 +165937,7 @@
   {
     "CD_HP": 388537360,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509107(BKL | 16/12/26 | C57227_08331318000167-Receptivo)"
+    "IND_DT": "63/2509107(INS | 17/12/26 | C57227_08331318000167-Receptivo)"
   },
   {
     "CD_HP": 388537435,
@@ -166096,8 +166241,8 @@
   },
   {
     "CD_HP": 388550704,
-    "NR_CONTRATO": 2,
-    "IND_DT": "63/2503427(DES | 05/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2498210(DES | 30/11/26 | C58771_JONNATHA_ELIAS_DE-Canais Exclusivo Empresas)"
+    "NR_CONTRATO": 3,
+    "IND_DT": "63/2509751(BKL | 17/12/26 | C61924_HUB_CONNECT_LTDA-Canais Exclusivo Empresas), 63/2503427(DES | 05/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto), 63/2498210(DES | 30/11/26 | C58771_JONNATHA_ELIAS_DE-Canais Exclusivo Empresas)"
   },
   {
     "CD_HP": 388550752,
@@ -166306,8 +166451,8 @@
   },
   {
     "CD_HP": 388558962,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2499713(DES | 07/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509697(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto), 63/2499713(DES | 07/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388558974,
@@ -166587,7 +166732,7 @@
   {
     "CD_HP": 388570970,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2501955(INS | 27/11/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2501955(BKL | 27/11/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 388571251,
@@ -166887,7 +167032,7 @@
   {
     "CD_HP": 388584215,
     "NR_CONTRATO": 2,
-    "IND_DT": "63/2508917(INS | 16/12/26 | C44842_V_SP-TEREZINHA_DE-Ativo), 63/2504407(DES | 03/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
+    "IND_DT": "63/2508917(INS | 16/12/26 | C44842_V_SP-TEREZINHA_DE-Ativo), 63/2504407(BKL | 03/12/26 | C51709_V_SP-AUTOMACAO_40432544000147-Canais Eletronicos)"
   },
   {
     "CD_HP": 388584326,
@@ -166922,7 +167067,7 @@
   {
     "CD_HP": 388584695,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504547(DES | 03/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2504547(BKL | 03/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388584722,
@@ -166937,7 +167082,7 @@
   {
     "CD_HP": 388585052,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504660(DES | 03/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2504660(BKL | 03/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 388585111,
@@ -166997,7 +167142,7 @@
   {
     "CD_HP": 388586499,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2504946(INS | 04/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2504946(BKL | 04/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388586587,
@@ -167022,7 +167167,7 @@
   {
     "CD_HP": 388587920,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2505209(INS | 05/12/26 | C59259_TERE-Lojas Proprias)"
+    "IND_DT": "63/2505209(BKL | 05/12/26 | C59259_TERE-Lojas Proprias)"
   },
   {
     "CD_HP": 388588145,
@@ -167172,7 +167317,7 @@
   {
     "CD_HP": 388594853,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506159(BKL | 08/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
+    "IND_DT": "63/2506159(DES | 17/12/26 | C60575_SELF_TELECOM_PI_COM-Agente Autorizado)"
   },
   {
     "CD_HP": 388595336,
@@ -167197,7 +167342,7 @@
   {
     "CD_HP": 388596177,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506388(BKL | 09/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2506388(DES | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388596547,
@@ -167232,7 +167377,7 @@
   {
     "CD_HP": 388597984,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506817(BKL | 09/12/26 | C59656_JANE_MARIA_CRUZ-Ativo)"
+    "IND_DT": "63/2506817(DES | 17/12/26 | C59656_JANE_MARIA_CRUZ-Ativo)"
   },
   {
     "CD_HP": 388598752,
@@ -167267,12 +167412,17 @@
   {
     "CD_HP": 388599305,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2506990(BKL | 10/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2506990(INS | 10/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388599313,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2507040(INS | 12/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 388600346,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509700(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 388600546,
@@ -167327,12 +167477,12 @@
   {
     "CD_HP": 388603207,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2507600(DES | 11/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2507600(BKL | 11/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388603221,
-    "NR_CONTRATO": 1,
-    "IND_DT": "63/2507597(DES | 11/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "NR_CONTRATO": 2,
+    "IND_DT": "63/2509948(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo), 63/2507597(DES | 11/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388603378,
@@ -167392,12 +167542,12 @@
   {
     "CD_HP": 388605020,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2508542(BKL | 15/12/26 | C59260_SHTE-Lojas Proprias)"
+    "IND_DT": "63/2508542(INS | 17/12/26 | C59260_SHTE-Lojas Proprias)"
   },
   {
     "CD_HP": 388605290,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509506(BKL | 16/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+    "IND_DT": "63/2509506(INS | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
   },
   {
     "CD_HP": 388605506,
@@ -167487,12 +167637,17 @@
   {
     "CD_HP": 388609918,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509247(BKL | 16/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
+    "IND_DT": "63/2509247(INS | 17/12/26 | C56710_AV_PI-HIKARI_TEC-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388610116,
     "NR_CONTRATO": 1,
-    "IND_DT": "63/2509158(BKL | 16/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+    "IND_DT": "63/2509158(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
+  },
+  {
+    "CD_HP": 388611293,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509719(BKL | 17/12/26 | C57371_22116625000156-Ativo)"
   },
   {
     "CD_HP": 388611448,
@@ -167502,11 +167657,31 @@
   {
     "CD_HP": 388611854,
     "NR_CONTRATO": 1,
-    "IND_DT": "69/1152300(BKL | 16/12/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+    "IND_DT": "69/1152300(INS | 17/12/26 | C51075_AV_PI-DELTA_CELL-Agente Autorizado)"
+  },
+  {
+    "CD_HP": 388611860,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509565(INS | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   },
   {
     "CD_HP": 388612349,
     "NR_CONTRATO": 1,
     "IND_DT": "63/2509468(BKL | 16/12/26 | C61792_SELF_TELECOM_PI_COM-Agente Autorizado)"
+  },
+  {
+    "CD_HP": 388613441,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509573(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
+    "CD_HP": 388615322,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509913(BKL | 17/12/26 | C60479_BRASILCENTER_COMUNIC-Porta Porta Exclusivo)"
+  },
+  {
+    "CD_HP": 388615371,
+    "NR_CONTRATO": 1,
+    "IND_DT": "63/2509905(BKL | 17/12/26 | C01128_LUMAR_NEGOCIOS_EM_TELECOM-Porta Porta Indireto)"
   }
 ]
