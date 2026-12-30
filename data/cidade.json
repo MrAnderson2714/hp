@@ -31,13 +31,13 @@
   },
   {
     "UF": "PE",
-    "NM_CIDADE": "PAULISTA",
-    "CD_IBGE": 2610707
+    "NM_CIDADE": "OLINDA",
+    "CD_IBGE": 2609600
   },
   {
     "UF": "PE",
-    "NM_CIDADE": "OLINDA",
-    "CD_IBGE": 2609600
+    "NM_CIDADE": "PAULISTA",
+    "CD_IBGE": 2610707
   },
   {
     "UF": "PE",
@@ -76,13 +76,13 @@
   },
   {
     "UF": "CE",
-    "NM_CIDADE": "EUSEBIO",
-    "CD_IBGE": 2304285
+    "NM_CIDADE": "AQUIRAZ",
+    "CD_IBGE": 2301000
   },
   {
     "UF": "CE",
-    "NM_CIDADE": "AQUIRAZ",
-    "CD_IBGE": 2301000
+    "NM_CIDADE": "EUSEBIO",
+    "CD_IBGE": 2304285
   },
   {
     "UF": "PE",
